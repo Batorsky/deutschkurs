@@ -1,0 +1,1743 @@
+<!doctype html>
+<!-- BatorskyLab · положить как deutsch/index.html · уроки: deutsch/lessons/01-01-....html -->
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <title>
+      Часть 1 · с нуля до A1 — программа уроков 1.1–1.12 — BatorskyLab
+    </title>
+    <meta
+      name="description"
+      content="Программа части 1 курса немецкого языка BatorskyLab: с нуля до A1, четыре раздела, уроки 1.1–1.12 с целями, лексикой, грамматикой и артефактами."
+    />
+      :root {
+        --bg: #f7f7f2;
+        --paper: #fff;
+        --ink: #242c29;
+        --muted: #727a74;
+        --line: #e1e5dd;
+        --green: #246c50;
+        --tint: #eaf2e9;
+        --red: #a53535;
+        --gold: #8b6a34;
+        --lesen: #1f7a4d;
+        --hoeren: #1554b0;
+        --schreiben: #a5730a;
+        --sprechen: #b0184f;
+        --gram: #5a34c7;
+        --wort: #0b7c7c;
+        --serif:
+          "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+          "Times New Roman", serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 30px;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.8 system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+      }
+      a {
+        color: inherit;
+      }
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #77bba0;
+        outline-offset: 4px;
+      }
+      .skip {
+        position: fixed;
+        top: -90px;
+        left: 12px;
+        background: #fff;
+        padding: 10px;
+        z-index: 50;
+      }
+      .skip:focus {
+        top: 12px;
+      }
+      .sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        width: 265px;
+        padding: 28px 22px;
+        background: #eeefe8;
+        border-right: 1px solid var(--line);
+        overflow: auto;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+        font-weight: 750;
+        text-decoration: none;
+        letter-spacing: -0.8px;
+      }
+      .mark {
+        background: var(--ink);
+        color: #fff;
+        border-radius: 8px;
+        padding: 0 8px;
+        font-size: 18px;
+      }
+      .tri {
+        display: flex;
+        width: 34px;
+        height: 4px;
+        border-radius: 99px;
+        overflow: hidden;
+        margin: 14px 0 0;
+      }
+      .tri i {
+        flex: 1;
+      }
+      .tri i:nth-child(1) {
+        background: #2c332f;
+      }
+      .tri i:nth-child(2) {
+        background: #b23b32;
+      }
+      .tri i:nth-child(3) {
+        background: #d8a531;
+      }
+      .eyebrow {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1.6px;
+        font-weight: 700;
+        color: var(--green);
+      }
+      .course {
+        font-size: 15px;
+        font-weight: 650;
+        margin: 26px 0 10px;
+      }
+      .small {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .sidenav {
+        display: grid;
+        gap: 4px;
+        margin-top: 16px;
+      }
+      .sidenav a {
+        font-size: 13px;
+        color: #616b63;
+        text-decoration: none;
+        padding: 9px 11px;
+        border-radius: 8px;
+      }
+      .sidenav a:hover,
+      .sidenav a[aria-current] {
+        background: #fff;
+        color: var(--green);
+      }
+      .sidenav a small {
+        color: var(--muted);
+        margin-right: 9px;
+      }
+      .sidefoot {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      main {
+        margin-left: 265px;
+      }
+      .topbar {
+        display: flex;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 20px 35px;
+        border-bottom: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .topbar a {
+        text-decoration: none;
+      }
+      .menu {
+        display: none;
+      }
+      .content {
+        max-width: 940px;
+        margin: auto;
+        padding: 54px 42px 70px;
+      }
+      h1 {
+        font-family: var(--serif);
+        font-size: clamp(36px, 4.6vw, 58px);
+        line-height: 1.08;
+        letter-spacing: -1.6px;
+        font-weight: 600;
+        margin: 21px 0;
+      }
+      h1 em {
+        font-style: italic;
+        color: var(--green);
+      }
+      h2 {
+        font-family: var(--serif);
+        font-size: 28px;
+        line-height: 1.3;
+        letter-spacing: -0.6px;
+        margin: 0 0 20px;
+        font-weight: 600;
+      }
+      h3 {
+        font-size: 17px;
+        line-height: 1.5;
+        margin: 0 0 10px;
+      }
+      .lead {
+        font-size: 19px;
+        color: #59625b;
+      }
+      .de {
+        font-family: var(--serif);
+        font-style: italic;
+      }
+      .meta {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        border-bottom: 1px solid var(--line);
+        padding: 8px 0 26px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .section {
+        margin-top: 48px;
+      }
+      p {
+        margin: 0 0 18px;
+      }
+      ul,
+      ol {
+        padding-left: 22px;
+      }
+      li {
+        margin: 7px 0;
+      }
+      .callout {
+        background: var(--tint);
+        border-left: 3px solid var(--green);
+        border-radius: 0 10px 10px 0;
+        padding: 22px 25px;
+        margin: 26px 0;
+      }
+      .callout p:last-child {
+        margin: 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 14px;
+        padding: 22px;
+      }
+      .card p,
+      .card li {
+        font-size: 14px;
+      }
+      .card p:last-child {
+        margin: 0;
+      }
+      .label {
+        display: block;
+        margin-bottom: 12px;
+      }
+      .fact {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--green);
+      }
+      .future {
+        color: var(--gold);
+      }
+      .quote {
+        font-size: 19px;
+        line-height: 1.8;
+        margin: 25px 0;
+        padding-left: 22px;
+        border-left: 2px solid #a8bca7;
+      }
+      /* маршрут */
+      .route {
+        margin: 30px 0 0;
+        background: linear-gradient(150deg, #1b2a24, #24382f 60%, #1e2f27);
+        border-radius: 16px;
+        padding: 24px;
+        color: #e6efe9;
+      }
+      .route .eyebrow {
+        color: #8fd6b0;
+      }
+      .route-line {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 16px 0 14px;
+      }
+      .stop {
+        flex: 1;
+        min-width: 104px;
+        border: 1px solid #38524a;
+        border-radius: 11px;
+        padding: 12px;
+        background: #20332c;
+        text-align: center;
+      }
+      .stop b {
+        display: block;
+        font-family: var(--serif);
+        font-size: 21px;
+        line-height: 1.2;
+      }
+      .stop span {
+        font-size: 11px;
+        color: #9fb8ad;
+      }
+      .stop.now {
+        background: #2f6f52;
+        border-color: #4d9c76;
+      }
+      .stop.now span {
+        color: #d7efe2;
+      }
+      .route p {
+        font-size: 13px;
+        color: #b7cabf;
+        margin: 0;
+      }
+      /* части */
+      .parts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-top: 20px;
+      }
+      .part {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 14px;
+        padding: 20px;
+        text-align: left;
+        width: 100%;
+        transition: 0.15s;
+      }
+      .part:hover {
+        border-color: #a8bca7;
+      }
+      .part b {
+        display: block;
+        font-size: 16px;
+        margin: 8px 0 6px;
+      }
+      .part span.d {
+        display: block;
+        font-size: 13px;
+        color: #59625b;
+      }
+      .pill {
+        display: inline-block;
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.7px;
+        text-transform: uppercase;
+        padding: 4px 8px;
+        border-radius: 6px;
+        background: #eef2ea;
+        color: #4c574f;
+        border: 1px solid var(--line);
+      }
+      .pill.ready {
+        background: #e4f1e8;
+        border-color: #a9cfbb;
+        color: #1c6242;
+      }
+      .pill.plan {
+        background: #f6efe1;
+        border-color: #e0cfa8;
+        color: #7d5f2c;
+      }
+      .part-body {
+        border: 1px solid var(--line);
+        border-top: 0;
+        border-radius: 0 0 14px 14px;
+        background: #fafbf8;
+        padding: 18px 20px;
+        margin: -6px 0 0;
+        font-size: 14px;
+      }
+      .part-body ul {
+        margin: 0;
+        font-size: 13.5px;
+      }
+      /* панель уроков */
+      .toolbar {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 16px;
+        padding: 20px;
+        margin: 22px 0;
+      }
+      .toggle {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0 0 14px;
+      }
+      .toggle button,
+      .btn {
+        border: 1px solid var(--line);
+        padding: 10px 16px;
+        border-radius: 9px;
+        font-size: 13px;
+        background: #fff;
+        color: var(--ink);
+        text-decoration: none;
+        display: inline-block;
+      }
+      .toggle button[aria-pressed="true"] {
+        background: var(--green);
+        border-color: var(--green);
+        color: #fff;
+      }
+      .primary {
+        background: var(--green);
+        color: #fff;
+        border-color: var(--green);
+      }
+      .search {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .search input {
+        flex: 1;
+        min-width: 200px;
+        border: 1px solid var(--line);
+        background: #fafbf8;
+        border-radius: 9px;
+        padding: 10px 13px;
+        font-size: 14px;
+      }
+      .bar {
+        height: 8px;
+        border-radius: 99px;
+        background: #eceee6;
+        overflow: hidden;
+        margin: 14px 0 8px;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        width: 0;
+        background: linear-gradient(90deg, var(--green), #4d9c76);
+        transition: width 0.35s;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .lesson {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 14px;
+        margin: 10px 0;
+        overflow: hidden;
+      }
+      .lesson-head {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        width: 100%;
+        text-align: left;
+        background: none;
+        border: 0;
+        padding: 18px 20px;
+      }
+      .lesson-head:hover {
+        background: #fafbf8;
+      }
+      .num {
+        font-family: var(--serif);
+        font-size: 22px;
+        color: var(--green);
+        min-width: 44px;
+        line-height: 1.3;
+      }
+      .lesson-head b {
+        display: block;
+        font-size: 16px;
+        line-height: 1.45;
+      }
+      .lesson-head .t {
+        flex: 1;
+      }
+      .chips {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-top: 8px;
+      }
+      .chip {
+        font-size: 10.5px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        padding: 3px 8px;
+        border-radius: 99px;
+        border: 1px solid var(--line);
+        color: #4c574f;
+        background: #f7f9f5;
+      }
+      .chip.lesen {
+        color: var(--lesen);
+        border-color: #a9cfbb;
+        background: #eef7f1;
+      }
+      .chip.hoeren {
+        color: var(--hoeren);
+        border-color: #a9c4ea;
+        background: #eef3fb;
+      }
+      .chip.schreiben {
+        color: var(--schreiben);
+        border-color: #e0cfa8;
+        background: #faf4e8;
+      }
+      .chip.sprechen {
+        color: var(--sprechen);
+        border-color: #e5aec4;
+        background: #fbeef3;
+      }
+      .chip.gram {
+        color: var(--gram);
+        border-color: #c3b3ee;
+        background: #f2eefc;
+      }
+      .chip.wort {
+        color: var(--wort);
+        border-color: #a5d6d6;
+        background: #eaf7f7;
+      }
+      .arrow {
+        color: var(--muted);
+        font-size: 13px;
+        transition: transform 0.2s;
+      }
+      .lesson.open .arrow {
+        transform: rotate(90deg);
+      }
+      .lesson-body {
+        border-top: 1px solid var(--line);
+        padding: 20px;
+        background: #fafbf8;
+        font-size: 14px;
+      }
+      .lesson-body dl {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 8px 16px;
+        margin: 0 0 16px;
+      }
+      .lesson-body dt {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: var(--muted);
+        padding-top: 4px;
+      }
+      .lesson-body dd {
+        margin: 0;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        border: 1px solid var(--line);
+        background: #f7f9f5;
+        color: #4c574f;
+        border-radius: 99px;
+        padding: 8px 15px;
+        font-size: 12.5px;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+        text-decoration: none;
+        transition: 0.15s;
+      }
+      .pill:hover {
+        border-color: var(--green);
+        background: var(--tint);
+        color: var(--green);
+      }
+      .pill:active {
+        transform: translateY(1px);
+      }
+      .pill[aria-pressed="true"] {
+        background: var(--green);
+        border-color: var(--green);
+        color: #fff;
+      }
+      .pill[aria-pressed="true"]:hover {
+        background: #1c5941;
+        border-color: #1c5941;
+        color: #fff;
+      }
+      .pill.mark {
+        margin-left: auto;
+      }
+      .empty {
+        border: 1px dashed var(--line);
+        border-radius: 14px;
+        padding: 26px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 14px;
+        background: #fff;
+      }
+      /* таблицы и материалы */
+      .table-wrap {
+        overflow: auto;
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        background: #fff;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+        min-width: 620px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 16px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: var(--muted);
+        background: #f0f3ec;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      .materials,
+      .practice {
+        margin-top: 48px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 30px;
+        background: #fff;
+      }
+      .resource {
+        display: block;
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+        padding: 16px 0;
+        font-size: 14px;
+      }
+      .resource:last-of-type {
+        border: 0;
+      }
+      .resource span {
+        display: block;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .resource:hover strong {
+        text-decoration: underline;
+      }
+      details {
+        margin: 22px 0 0;
+      }
+      summary {
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 650;
+        color: var(--green);
+      }
+      .next {
+        border-top: 1px solid var(--line);
+        margin-top: 38px;
+        padding-top: 25px;
+      }
+      .next p {
+        font-size: 14px;
+      }
+      .foot {
+        border-top: 1px solid var(--line);
+        margin-top: 36px;
+        padding-top: 20px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 1050px) {
+        .sidebar {
+          width: 230px;
+          padding: 26px 16px;
+        }
+        main {
+          margin-left: 230px;
+        }
+        .content {
+          padding: 40px 26px;
+        }
+      }
+      @media (max-width: 800px) {
+        .sidebar {
+          display: none;
+          position: static;
+          width: 100%;
+        }
+        .sidebar.open {
+          display: block;
+        }
+        main {
+          margin: 0;
+        }
+        .menu {
+          display: block;
+          background: none;
+          border: 0;
+          font-size: 12px;
+          color: var(--green);
+          padding: 0;
+        }
+        .content {
+          padding: 34px 22px 50px;
+        }
+        .topbar {
+          padding: 18px 22px;
+        }
+        .grid,
+        .parts {
+          grid-template-columns: 1fr;
+        }
+        .materials,
+        .practice,
+        .toolbar {
+          padding: 22px;
+        }
+        .lead {
+          font-size: 17px;
+        }
+        .lesson-body dl {
+          grid-template-columns: 1fr;
+          gap: 2px 0;
+        }
+        .lesson-body dt {
+          margin-top: 10px;
+        }
+        .stop {
+          min-width: calc(50% - 4px);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          transition: none !important;
+        }
+      }
+      @media print {
+        .sidebar,
+        .topbar,
+        .skip,
+        .toolbar .toggle,
+        .toolbar .search,
+        .actions,
+        .arrow {
+          display: none !important;
+        }
+        main {
+          margin: 0;
+        }
+        .content {
+          padding: 0;
+          max-width: none;
+        }
+        body {
+          background: #fff;
+        }
+        .card,
+        .lesson,
+        .route,
+        .part {
+          break-inside: avoid;
+        }
+        .lesson-body {
+          display: block !important;
+        }
+        .table-wrap {
+          overflow: visible;
+        }
+        table {
+          min-width: 0;
+        }
+      }
+          .backlink {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        border: 1px solid var(--line);
+        background: #f7f9f5;
+        color: #4c574f;
+        border-radius: 99px;
+        padding: 8px 15px;
+        font-size: 12.5px;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+        text-decoration: none;
+        transition: 0.15s;
+      }
+      .backlink:hover {
+        border-color: var(--green);
+        background: var(--tint);
+        color: var(--green);
+      }
+    </style>  </head>
+  <body>
+    <a href="#map" class="skip">К программе части 1</a>
+
+    <aside class="sidebar" id="sidebar" aria-label="Содержание программы части 1">
+      <a class="brand" href="../index.html"
+        ><span class="mark" aria-hidden="true">B</span>BatorskyLab</a
+      >
+      <span class="tri" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div class="course">Изучаем немецкий язык: с нуля до C1</div>
+      <p class="small">Часть 1 · с нуля до A1<br />12 уроков · 4 раздела</p>
+      <span class="eyebrow">На этой странице</span>
+      <nav class="sidenav">
+        <a href="#sections"><small>01</small>Разделы части 1</a>
+        <a href="#lessons"><small>02</small>Уроки 1.1–1.12</a>
+        <a href="#exam"><small>03</small>Экзамен B2</a>
+      </nav>
+      <div class="sidefoot">
+        <a class="backlink" href="index.html">← К карте курса</a><br /><br />
+        Один урок — одна HTML-страница.<br />Лекция здесь, тренинг в чате.
+      </div>
+    </aside>
+
+    <main id="map">
+      <header class="topbar">
+        <button
+          id="menu"
+          class="menu"
+          aria-expanded="false"
+          aria-controls="sidebar"
+        >
+          ☰ Содержание
+        </button>
+        <a href="../index.html">← На сайт</a>
+        <a href="index.html">К карте курса ↗</a>
+      </header>
+
+      <div class="content">
+        <header>
+          <span class="eyebrow">BatorskyLab · Часть 1 подробно</span>
+          <h1>Часть 1:<br /><em>с нуля до A1</em></h1>
+          <p class="lead">
+            Двенадцать уроков, четыре раздела, сквозной герой — архитектор Антон.
+            Здесь подробная сетка программы: цель, ситуация героя, лексика,
+            грамматика, артефакт и критерий готовности каждого урока. Обзор всех
+            частей курса — на <a href="index.html">главной странице</a>.
+          </p>
+          <div class="meta">
+            <span>12 уроков · 4 раздела</span>
+            <span>Артефакт в каждом уроке</span>
+            <span>Лекция → тренинг в чате</span>
+            <span>Финиш — проверка уровня A1</span>
+          </div>
+        </header>
+        <section class="section" id="sections">
+          <span class="eyebrow label">01 / Разделы</span>
+          <h2>Четыре раздела от нуля до A1</h2>
+          <p>
+            Двенадцать уроков, четыре раздела по три урока. Каждый раздел
+            заканчивается ситуацией, в которой Антон уже может что-то сделать
+            сам: представиться, договориться о времени, объяснить, что ему
+            нужно, дойти и написать.
+          </p>
+          <div class="grid" id="sectionsGrid"></div>
+          <div class="callout">
+            <strong>Что считается финишем части 1.</strong> Не «прочитаны 12
+            уроков», а внутренние условия: Антон представляется и задаёт
+            встречные вопросы, понимает медленную речь на знакомые темы, пишет
+            короткое сообщение из пяти-шести фраз. В уроке 1.12 это проверяется
+            по формату A1, а не по ощущению.
+          </div>
+        </section>
+        <section class="section" id="lessons">
+          <span class="eyebrow label">02 / Программа</span>
+          <h2>Уроки 1.1 — 1.12</h2>
+          <p>
+            Откройте урок, чтобы увидеть цель, ситуацию героя, лексику,
+            грамматику, артефакт и критерий готовности. Кнопка внутри отдаёт
+            бриф для чата-тренинга. Ссылки на страницы появятся по мере выпуска
+            файлов: один урок за итерацию.
+          </p>
+
+          <div class="toolbar">
+            <div
+              class="toggle"
+              id="filters"
+              role="group"
+              aria-label="Фильтр по разделам"
+            >
+              <button type="button" data-sec="0" aria-pressed="true">
+                Все 12
+              </button>
+              <button type="button" data-sec="1" aria-pressed="false">
+                1 · Первый контакт
+              </button>
+              <button type="button" data-sec="2" aria-pressed="false">
+                2 · Рабочий день
+              </button>
+              <button type="button" data-sec="3" aria-pressed="false">
+                3 · Офис и вещи
+              </button>
+              <button type="button" data-sec="4" aria-pressed="false">
+                4 · Выживание в среде
+              </button>
+            </div>
+            <div class="search">
+              <input
+                type="search"
+                id="q"
+                placeholder="Поиск по теме, грамматике или артефакту"
+                aria-label="Поиск по урокам"
+              />
+              <button type="button" class="btn" id="expandAll">
+                Раскрыть все
+              </button>
+              <button type="button" class="btn" id="collapseAll">
+                Свернуть
+              </button>
+            </div>
+            <div class="bar" aria-hidden="true"><i id="progressBar"></i></div>
+            <div class="actions">
+              <span class="small" id="progressText"
+                >Отмечено пройденными: 0 из 12</span
+              >
+              <span class="small" id="shownText" style="margin-left: auto"
+                >Показано 12 из 12</span
+              >
+              <button type="button" class="btn primary" id="downloadProgram">
+                Скачать программу части 1 .md ↓
+              </button>
+            </div>
+          </div>
+
+          <div id="lessonList"></div>
+          <div class="empty" id="emptyState" hidden>
+            Ничего не найдено. Измените запрос или выберите раздел «Все 12».
+          </div>
+        </section>
+        <section class="section" id="exam">
+          <span class="eyebrow label">03 / Экзамен</span>
+          <h2>Цель B2: сначала удалённо, если нет — в России</h2>
+          <p>
+            Экзаменационный блок идёт после части 4 и разбирает формат по
+            модулям, тайминг и логистику. Здесь — только рамка, чтобы вы с
+            самого начала понимали, к чему идёте. Доступность форматов меняется,
+            поэтому перед записью всё перепроверяется у центра письменно.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Вариант</th>
+                  <th>Где сдаётся</th>
+                  <th>Что важно знать</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>Goethe-Zertifikat B2</b></td>
+                  <td>Институт или лицензированный центр</td>
+                  <td>
+                    Четыре модуля, каждый зачитывается отдельно при 60% и выше.
+                    Lesen 65 мин, Hören 40, Schreiben 75, Sprechen 15.
+                  </td>
+                </tr>
+                <tr>
+                  <td><b>Goethe «digital»</b></td>
+                  <td>Тот же центр, ноутбук на месте</td>
+                  <td>
+                    Цифровой формат не означает сдачу из дома. Это ноутбук в
+                    центре, а не удалёнка.
+                  </td>
+                </tr>
+                <tr>
+                  <td><b>telc, линейка Remote Tests</b></td>
+                  <td>Зависит от центра и страны</td>
+                  <td>
+                    Единственный шанс на домашний формат. Какие уровни доступны
+                    и на каких условиях — подтверждает центр письменно.
+                  </td>
+                </tr>
+                <tr>
+                  <td><b>ÖSD</b></td>
+                  <td>Центры, в том числе в России</td>
+                  <td>
+                    Австрийский диплом, бесплатные пробные комплекты на сайте
+                    провайдера.
+                  </td>
+                </tr>
+                <tr>
+                  <td><b>Гёте-Институт в России</b></td>
+                  <td>Экзамены сейчас не проводятся</td>
+                  <td>
+                    Планировать сдачу там нельзя; альтернатива — ÖSD или
+                    telc-центр, либо выездная сессия.
+                  </td>
+                </tr>
+                <tr>
+                  <td><b>onSET и тесты уровня</b></td>
+                  <td>Онлайн</td>
+                  <td>
+                    Диагностика уровня, а не сертификат для вуза или визы.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <strong>Держим как допущение, а не как факт.</strong> «Экзамен можно
+            сдать удалённо» — гипотеза, которую нужно подтвердить письмом из
+            центра: уровень, формат прокторинга, дата, дедлайн, цена, признание
+            сертификата принимающей стороной. План Б — центр в России, план В —
+            выездная сессия.
+          </div>
+        </section>
+        <footer class="foot">
+          BatorskyLab · Изучаем немецкий язык: с нуля до C1 / Часть 1 · с нуля до
+          A1 · Отметки о прохождении автоматически не сохраняются.
+        </footer>
+      </div>
+    </main>
+    <script>
+      const $ = (s) => document.querySelector(s);
+
+      const SECTIONS = [
+        {
+          n: 1,
+          title: "Первый контакт",
+          d: "Буквы и звуки, приветствие, представление, профессия. Антон входит в бюро и знакомится с Frau Weber.",
+        },
+        {
+          n: 2,
+          title: "Рабочий день",
+          d: "Числа и время, распорядок, глаголы в настоящем времени, вопросы и отрицание. Антон договаривается о встрече.",
+        },
+        {
+          n: 3,
+          title: "Офис и вещи",
+          d: "Предметы и артикли, где что лежит, модальные глаголы. Антон объясняет, что ему нужно для работы.",
+        },
+        {
+          n: 4,
+          title: "Выживание в среде",
+          d: "Кафе и покупки, дорога и ориентиры, первое письмо. Антон действует сам и проверяет уровень A1.",
+        },
+      ];
+
+      const PARTS = [
+        {
+          id: 1,
+          t: "Часть 1 · с нуля до A1",
+          s: "ready",
+          d: "12 уроков, 4 раздела. Программа готова и раскрыта ниже.",
+          list: [
+            "Раздел 1: буквы и звуки, приветствие, представление, профессия.",
+            "Раздел 2: числа и время, распорядок дня, настоящее время, вопросы и отрицание.",
+            "Раздел 3: предметы и артикли, местоположение, модальные глаголы.",
+            "Раздел 4: кафе и покупки, дорога, первое письмо, проверка A1.",
+          ],
+        },
+        {
+          id: 2,
+          t: "Часть 2 · A1 → A2",
+          s: "plan",
+          d: "Ориентир 12 уроков. Быт и прошедшее время.",
+          list: [
+            "Perfekt и Präteritum от sein и haben: рассказ о выходных и о прошлом проекте.",
+            "Dativ, предлоги с двойным управлением, порядок слов после обстоятельств.",
+            "Придаточные с weil и dass: объяснить причину и передать чужую мысль.",
+            "Ситуации: жильё и аренда, покупки и возврат, врач и запись на приём, поездки.",
+          ],
+        },
+        {
+          id: 3,
+          t: "Часть 3 · A2 → B1",
+          s: "plan",
+          d: "Ориентир 12 уроков. Самостоятельность в проекте.",
+          list: [
+            "Konjunktiv II вежливости и предположения, относительные придаточные, Genitiv.",
+            "Связки и структура высказывания: мнение, аргумент, пример, вывод.",
+            "Рабочие письма и телефонные разговоры: договориться, уточнить, перенести.",
+            "Ситуации: обсуждение проекта, звонок подрядчику, протокол встречи.",
+          ],
+        },
+        {
+          id: 4,
+          t: "Часть 4 · B1 → B2",
+          s: "plan",
+          d: "Ориентир 12 уроков. Переезд в немецкое бюро.",
+          list: [
+            "Passiv во всех временах, сложные коннекторы, номинализация, причастные конструкции.",
+            "Аргументация и спор: уступка, контраргумент, вежливое несогласие.",
+            "Презентация и отчёт: структура, регистр, точность формулировок.",
+            "Ситуации: защита решения перед коллегами, письменный отчёт, документация.",
+          ],
+        },
+        {
+          id: "exam",
+          t: "Экзаменационный блок · B2",
+          s: "plan",
+          d: "4 занятия после части 4. Формат, прогоны, логистика.",
+          list: [
+            "Разбор четырёх модулей и критериев оценивания, порог 60% в каждом.",
+            "Тренировка под таймер: Lesen, Hören, Schreiben, Sprechen по отдельности и целиком.",
+            "Банк готовых фраз для устной части и шаблоны письменных заданий.",
+            "Логистика: удалённый формат как проверяемое допущение, центр в России, выездная сессия.",
+          ],
+        },
+        {
+          id: 5,
+          t: "Часть 5 · B2 → C1",
+          s: "plan",
+          d: "Ориентир 12 уроков. Проект целиком на немецком.",
+          list: [
+            "Имплицитный смысл, идиоматика, тонкие различия регистра.",
+            "Академическое и профессиональное письмо: сжатие, переформулирование, точность.",
+            "Спонтанная речь без подготовки: дискуссия, переговоры, возражения.",
+            "Ситуации: ведёт проект, объясняет решение заказчику, спорит с экспертами.",
+          ],
+        },];
+
+      const LESSONS = [
+        {
+          id: "1.1",
+          sec: 1,
+          title: "Немецкий звучит иначе: буквы, звуки и первое Hallo",
+          slug: "01-01-buchstaben-und-hallo",
+          ready: true,
+          skill: ["lesen", "hoeren"],
+          goal: "Читать вслух незнакомое слово по правилам и здороваться, не угадывая произношение.",
+          story:
+            "Первый день Антона в бюро. Frau Weber встречает его в коридоре и представляется.",
+          lex: "Алфавит, ä ö ü ß, сочетания ei и ie, eu и äu, sch, sp и st, ch, z, v и w. Приветствия и прощания: Hallo, Guten Tag, Auf Wiedersehen, Tschüss.",
+          gram: "Личные местоимения ich, du, Sie. Глагол на втором месте в простом предложении. Понятие артикля der, die, das.",
+          artifact:
+            "Карточка чтения: 20 слов с пометкой, какое правило работает",
+          af: "1.1-lese-karte.md",
+          crit: "Читает 20 незнакомых слов вслух и объясняет пять правил чтения; здоровается и прощается уместно.",
+          tasks: [
+            "Чтение вслух: 20 слов, разбор ошибок в звуках.",
+            "Мини-диктант: 6 слов на ei, ie, eu, sch, ch.",
+            "Диалог: приветствие и прощание в трёх ситуациях — коридор, письмо, телефон.",
+          ],
+        },
+
+        {
+          id: "1.2",
+          sec: 1,
+          title: "Кто вы: представление и вежливая дистанция",
+          slug: "01-02-sich-vorstellen",
+          skill: ["sprechen", "gram"],
+          goal: "Представиться, спросить имя и страну, выбрать du или Sie без ошибки в регистре.",
+          story:
+            "Знакомство с командой: Herr Brandt предлагает перейти на du, Frau Weber остаётся на Sie.",
+          lex: "Имя, страна, город, язык. Wie heißen Sie? Woher kommen Sie? Ich komme aus Russland. Ich spreche Russisch und ein bisschen Deutsch.",
+          gram: "sein: ich bin, du bist, Sie sind. heißen и kommen в настоящем времени. W-Fragen и порядок слов. Обращение du и Sie.",
+          artifact: "Визитка Антона: восемь фраз о себе",
+          af: "1.2-steckbrief.md",
+          crit: "Представляется без пауз, задаёт три встречных вопроса, не путает du и Sie.",
+          tasks: [
+            "Дрилл: формы sein и kommen, 12 подстановок.",
+            "Диалог: знакомство с двумя коллегами, разный регистр.",
+            "Мини-письмо: пять фраз о себе для рабочей страницы.",
+          ],
+        },
+
+        {
+          id: "1.3",
+          sec: 1,
+          title: "Профессия и место работы",
+          slug: "01-03-beruf-und-arbeit",
+          skill: ["wort", "sprechen"],
+          goal: "Сказать, кто вы по профессии и где работаете, отличить ein от kein.",
+          story:
+            "Обед с командой: коллеги спрашивают, чем Антон занимался раньше и над чем работает сейчас.",
+          lex: "Профессии и рабочие места: Architekt, Architektin, Ingenieur, Büro, Firma, Baustelle, Projekt. Числа от 0 до 20 для телефона.",
+          gram: "Профессия без артикля: Ich bin Architekt. Неопределённый артикль ein и eine, отрицание kein и keine. Предлог bei и работа в фирме.",
+          artifact: "Профиль на бейдже и мини-диалог знакомства",
+          af: "1.3-berufsprofil.md",
+          crit: "Называет профессию и место работы, отрицает неверное предположение через kein, диктует номер телефона.",
+          tasks: [
+            "Дрилл: ein, eine, kein, keine на 12 предметах и профессиях.",
+            "Диалог: расспрос о работе с уточнениями.",
+            "Диктант: пять телефонных номеров.",
+          ],
+        },
+
+        {
+          id: "1.4",
+          sec: 2,
+          title: "Числа, время и договорённости",
+          slug: "01-04-zahlen-und-zeit",
+          skill: ["hoeren", "wort"],
+          goal: "Понять время на слух и назначить встречу без путаницы в halb и vor.",
+          story:
+            "Frau Weber предлагает созвон и диктует время. Антон записывает и переспрашивает.",
+          lex: "Числа до 100, дни недели, время: Es ist halb neun, Viertel vor acht, um zehn Uhr. Wann? Um wie viel Uhr?",
+          gram: "Предлоги времени am, um, von bis. Порядок обстоятельства времени перед другими членами предложения.",
+          artifact: "Расписание дня Антона с временем встреч",
+          af: "1.4-tagesplan.md",
+          crit: "Записывает шесть времён на слух без ошибок, назначает и подтверждает встречу.",
+          tasks: [
+            "Дрилл: время цифрами и словами, 12 позиций.",
+            "Аудио-диктант: шесть назначенных встреч.",
+            "Диалог: согласовать время и переспросить.",
+          ],
+        },
+
+        {
+          id: "1.5",
+          sec: 2,
+          title: "Мой день: глаголы в настоящем времени",
+          slug: "01-05-tagesablauf",
+          skill: ["gram", "schreiben"],
+          goal: "Рассказать распорядок дня, ставя глагол на второе место и приставку в конец.",
+          story:
+            "Антон описывает свой обычный день коллеге, которая удивляется раннему подъёму.",
+          lex: "Распорядок: aufstehen, frühstücken, fahren, arbeiten, anfangen, aufhören, einkaufen, schlafen gehen.",
+          gram: "Настоящее время правильных и сильных глаголов: fahren, lesen, sprechen. Отделяемые приставки: Ich stehe um sieben Uhr auf.",
+          artifact: "Tagesablauf: десять предложений о своём дне",
+          af: "1.5-tagesablauf.md",
+          crit: "Десять предложений без ошибок в позиции глагола, минимум четыре с отделяемой приставкой.",
+          tasks: [
+            "Дрилл: спряжение сильных глаголов, 12 форм.",
+            "Сборка предложений с отделяемой приставкой.",
+            "Мини-письмо: распорядок дня, 60 слов.",
+          ],
+        },
+
+        {
+          id: "1.6",
+          sec: 2,
+          title: "Вопросы и отрицание: уточнить и вежливо отказать",
+          slug: "01-06-fragen-und-verneinung",
+          skill: ["sprechen", "gram"],
+          goal: "Задать вопрос двух типов и отказать так, чтобы это не звучало грубо.",
+          story:
+            "Herr Brandt предлагает встречу в семь утра. Антон уточняет детали и вежливо просит перенести.",
+          lex: "Уточнения: Wie bitte? Können Sie das wiederholen? Leider geht das nicht. Passt es auch später?",
+          gram: "Вопрос без вопросительного слова: глагол на первом месте. W-Fragen. Отрицание nicht и kein: где стоит nicht.",
+          artifact: "Диалог: уточнить время и попросить о переносе",
+          af: "1.6-termin-dialog.md",
+          crit: "Задаёт по три вопроса каждого типа, отрицает через nicht и kein без путаницы, отказывает вежливо.",
+          tasks: [
+            "Дрилл: nicht или kein, 12 предложений.",
+            "Трансформация: утверждение в вопрос двух типов.",
+            "Диалог: перенос встречи с вежливым отказом.",
+          ],
+        },
+
+        {
+          id: "1.7",
+          sec: 3,
+          title: "Что это: предметы, артикли и множественное число",
+          slug: "01-07-dinge-und-artikel",
+          skill: ["wort", "gram"],
+          goal: "Назвать предмет с артиклем, попросить его и сказать, что его нет.",
+          story: "Антон собирает рабочее место и просит у коллеги недостающее.",
+          lex: "Офис: der Plan, der Rechner, das Lineal, die Zeichnung, der Stift, die Mappe, das Modell. Формы множественного числа.",
+          gram: "Akkusativ: Ich brauche einen Plan. Артикли в именительном и винительном падеже, отрицание kein в обоих.",
+          artifact: "Список вещей в бюро с артиклем и множественным числом",
+          af: "1.7-bueroliste.md",
+          crit: "Двадцать существительных с верным артиклем и множественным числом; просит предмет в винительном падеже.",
+          tasks: [
+            "Дрилл: der, die, das и формы множественного числа.",
+            "Подстановка: einen, eine, ein в винительном падеже.",
+            "Диалог: попросить три предмета и сказать, чего нет.",
+          ],
+        },
+
+        {
+          id: "1.8",
+          sec: 3,
+          title: "Где что лежит: место и направление",
+          slug: "01-08-wo-und-wohin",
+          skill: ["lesen", "gram"],
+          goal: "Ответить, где предмет, и сказать, куда его положить, не путая Wo и Wohin.",
+          story:
+            "Антон ищет папку с чертежами и объясняет коллеге, где она лежала.",
+          lex: "Мебель и место: Tisch, Regal, Schrank, Schublade, neben, auf, in, an, unter, über. Есть и имеется: es gibt.",
+          gram: "Wo с дательным падежом: auf dem Tisch, in der Mappe. Wohin с винительным: auf den Tisch. Конструкция es gibt.",
+          artifact: "Схема бюро с подписями, где что находится",
+          af: "1.8-buero-plan.md",
+          crit: "Описывает расположение восьми предметов и различает Wo и Wohin в шести парах.",
+          tasks: [
+            "Дрилл: dem, der, den после предлогов места.",
+            "Сборка: восемь предложений о расположении.",
+            "Диалог: спросить, где вещь, и объяснить, куда положить.",
+          ],
+        },
+
+        {
+          id: "1.9",
+          sec: 3,
+          title: "Могу, должен, хочу: модальные глаголы и рамка",
+          slug: "01-09-modalverben",
+          skill: ["gram", "schreiben"],
+          goal: "Сказать о возможности, обязанности и желании, отправляя смысловой глагол в конец.",
+          story:
+            "Антон пишет короткое сообщение: что он может сделать сегодня, а что должен перенести.",
+          lex: "können, müssen, wollen, möchten, dürfen. Рабочие обязательства: Termin, Frist, Aufgabe, Besprechung.",
+          gram: "Модальный глагол на втором месте, инфинитив в конце: Ich muss den Termin verschieben. Рамка предложения.",
+          artifact: "Сообщение коллеге: могу сегодня, должен перенести",
+          af: "1.9-nachricht.md",
+          crit: "Восемь предложений с модальными глаголами, инфинитив в конце, сообщение из пяти фраз понятно без пояснений.",
+          tasks: [
+            "Дрилл: спряжение модальных глаголов.",
+            "Сборка рамки: 10 предложений с инфинитивом в конце.",
+            "Мини-письмо: пять фраз о возможности и обязанности.",
+          ],
+        },
+
+        {
+          id: "1.10",
+          sec: 4,
+          title: "Кафе и покупки: цены и вежливая просьба",
+          slug: "01-10-cafe-und-einkaufen",
+          skill: ["sprechen", "hoeren"],
+          goal: "Заказать, спросить цену, понять ответ и расплатиться.",
+          story:
+            "Обеденный перерыв: Антон идёт в кафе рядом с бюро и покупает кофе для команды.",
+          lex: "Еда и напитки, счёт и цены, евро и центы. Ich hätte gern, Was kostet das, Zahlen, bitte. Sonst noch etwas?",
+          gram: "Вежливая форма hätte gern и möchte. Винительный падеж в заказе. Вопрос о цене и количестве.",
+          artifact: "Диалог заказа в кафе на восемь реплик",
+          af: "1.10-cafe-dialog.md",
+          crit: "Делает заказ, уточняет цену и количество, понимает суммы на слух.",
+          tasks: [
+            "Дрилл: цены и количества на слух.",
+            "Диалог: заказ, уточнение, счёт.",
+            "Ролевая смена: вы продавец, я покупатель.",
+          ],
+        },
+
+        {
+          id: "1.11",
+          sec: 4,
+          title: "Как добраться: транспорт и ориентиры",
+          slug: "01-11-wegbeschreibung",
+          skill: ["hoeren", "sprechen"],
+          goal: "Спросить дорогу, понять маршрут и объяснить его другому.",
+          story:
+            "Антон едет на стройплощадку и переспрашивает у коллеги, как добраться.",
+          lex: "Транспорт: Bus, Bahn, Zug, zu Fuß. Ориентиры: links, rechts, geradeaus, die Ampel, die Kreuzung. Wie komme ich zum Bahnhof?",
+          gram: "Предлоги mit, zu, nach, in. Вежливая форма повелительного наклонения: Gehen Sie, Nehmen Sie, Fahren Sie.",
+          artifact: "Маршрут до офиса: описание дороги из пяти шагов",
+          af: "1.11-wegbeschreibung.md",
+          crit: "Понимает маршрут на слух с первого раза и объясняет свой маршрут из пяти шагов.",
+          tasks: [
+            "Дрилл: mit dem, zum, zur, nach.",
+            "Аудио: маршрут из пяти шагов, воспроизвести.",
+            "Диалог: спросить дорогу и переспросить непонятное.",
+          ],
+        },
+
+        {
+          id: "1.12",
+          sec: 4,
+          title: "Первое письмо и проверка уровня A1",
+          slug: "01-12-erste-email-und-a1-check",
+          skill: ["schreiben", "lesen"],
+          goal: "Написать короткое рабочее сообщение и честно проверить, что уровень A1 закрыт.",
+          story:
+            "Антон пишет Frau Weber первое письмо: подтверждает встречу и прикладывает список вопросов.",
+          lex: "Обращение и подпись: Sehr geehrte Frau Weber, Liebe Frau Weber, Viele Grüße, Mit freundlichen Grüßen. Дата, тема письма, вложение.",
+          gram: "Повторение: порядок слов, артикли, модальные глаголы, время и предлоги. Структура короткого сообщения.",
+          artifact: "Письмо Frau Weber и чек-лист готовности A1",
+          af: "1.12-email-und-a1-check.md",
+          crit: "Письмо из шести-восьми фраз с верным обращением и подписью; чек-лист A1 заполнен честно, слабые места названы.",
+          tasks: [
+            "Письмо: шесть-восемь фраз, разбор по структуре и регистру.",
+            "Итоговый дрилл по слабым местам из журнала ошибок.",
+            "Самопроверка по четырём навыкам формата A1 и план перехода к части 2.",
+          ],
+        },
+      ];
+
+      const SKILL_NAMES = {
+        lesen: "Lesen",
+        hoeren: "Hören",
+        schreiben: "Schreiben",
+        sprechen: "Sprechen",
+        gram: "Grammatik",
+        wort: "Wortschatz",
+      };
+      const done = new Set();
+      let filterSec = 0,
+        query = "";
+
+      /* --- разделы части 1 --- */
+      const sg = $("#sectionsGrid");
+      SECTIONS.forEach((s) => {
+        const ids = LESSONS.filter((l) => l.sec === s.n)
+          .map((l) => l.id)
+          .join(" · ");
+        const c = document.createElement("div");
+        c.className = "card";
+        c.innerHTML =
+          '<span class="fact label">Раздел 1.' +
+          s.n +
+          "</span><h3>" +
+          s.title +
+          "</h3><p>" +
+          s.d +
+          '</p><p class="small" style="margin-top:12px">Уроки ' +
+          ids +
+          "</p>";
+        sg.appendChild(c);
+      });
+
+      /* --- уроки --- */
+      const list = $("#lessonList");
+      function briefText(l) {
+        return (
+          "# Бриф тренинга · Урок " +
+          l.id +
+          "\n\n" +
+          "Курс: Изучаем немецкий язык: с нуля до C1 (BatorskyLab)\n" +
+          "Часть 1 · с нуля до A1 · раздел 1." +
+          l.sec +
+          "\n" +
+          "Тема: " +
+          l.title +
+          "\n\n" +
+          "## Цель\n" +
+          l.goal +
+          "\n\n" +
+          "## Ситуация героя\n" +
+          l.story +
+          "\n\n" +
+          "## Лексика (только эта)\n" +
+          l.lex +
+          "\n\n" +
+          "## Грамматика (только эта)\n" +
+          l.gram +
+          "\n\n" +
+          "## Тренировать\n" +
+          l.tasks.map((t, i) => i + 1 + ". " + t).join("\n") +
+          "\n\n" +
+          "## Критерий «сдано»\n" +
+          l.crit +
+          "\n\n" +
+          "## Артефакт урока\n" +
+          l.artifact +
+          " → файл " +
+          l.af +
+          "\n\n" +
+          "## Что вернуть в чат-мастерскую (три строки)\n" +
+          "Освоено:\nПровалено (коды ошибок):\nЧто заложить в следующий урок:\n"
+        );
+      }
+      function download(name, text) {
+        const u = URL.createObjectURL(
+          new Blob([text], { type: "text/markdown;charset=utf-8" }),
+        );
+        const a = document.createElement("a");
+        a.href = u;
+        a.download = name;
+        document.body.append(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(u), 1000);
+      }
+      function render() {
+        list.innerHTML = "";
+        const shown = LESSONS.filter((l) => {
+          const okSec = !filterSec || l.sec === filterSec;
+          const hay = (
+            l.id +
+            " " +
+            l.title +
+            " " +
+            l.lex +
+            " " +
+            l.gram +
+            " " +
+            l.artifact +
+            " " +
+            l.goal
+          ).toLowerCase();
+          return okSec && (!query || hay.indexOf(query) >= 0);
+        });
+        $("#emptyState").hidden = shown.length > 0;
+        $("#shownText").textContent =
+          "Показано " + shown.length + " из " + LESSONS.length;
+        shown.forEach((l) => {
+          const wrap = document.createElement("div");
+          wrap.className = "lesson";
+          wrap.id = "lesson-" + l.id.replace(".", "-");
+          const head = document.createElement("button");
+          head.type = "button";
+          head.className = "lesson-head";
+          head.setAttribute("aria-expanded", "false");
+          head.setAttribute("aria-controls", "body-" + l.id.replace(".", "-"));
+          head.innerHTML =
+            '<span class="num">' +
+            l.id +
+            '</span><span class="t"><b>' +
+            l.title +
+            "</b>" +
+            '<span class="chips">' +
+            l.skill
+              .map(
+                (s) =>
+                  '<span class="chip ' + s + '">' + SKILL_NAMES[s] + "</span>",
+              )
+              .join("") +
+            '</span></span><span class="arrow">▸</span>';
+          const body = document.createElement("div");
+          body.className = "lesson-body";
+          body.id = "body-" + l.id.replace(".", "-");
+          body.hidden = true;
+          body.innerHTML =
+            "<dl>" +
+            "<dt>Цель</dt><dd>" +
+            l.goal +
+            "</dd>" +
+            "<dt>Ситуация героя</dt><dd>" +
+            l.story +
+            "</dd>" +
+            "<dt>Лексика</dt><dd>" +
+            l.lex +
+            "</dd>" +
+            "<dt>Грамматика</dt><dd>" +
+            l.gram +
+            "</dd>" +
+            "<dt>Артефакт</dt><dd>" +
+            l.artifact +
+            ' <span class="small">(' +
+            l.af +
+            ")</span></dd>" +
+            "<dt>Критерий готовности</dt><dd>" +
+            l.crit +
+            "</dd>" +
+            '<div class="actions">' +
+            '<a class="pill" href="lessons/' +
+            l.slug +
+            '.html">Открыть урок</a>' +
+            '<button type="button" class="pill" data-brief="' +
+            l.id +
+            '">Скачать бриф</button>' +
+            '<button type="button" class="pill mark" data-done="' +
+            l.id +
+            '" aria-pressed="' +
+            (done.has(l.id) ? "true" : "false") +
+            '">' +
+            (done.has(l.id) ? "✓ Пройдено" : "Пройдено") +
+            "</button>" +
+            "</div>";
+          head.addEventListener("click", () => {
+            const open = body.hidden;
+            body.hidden = !open;
+            wrap.classList.toggle("open", open);
+            head.setAttribute("aria-expanded", String(open));
+          });
+          body.querySelector("[data-brief]").addEventListener("click", () => {
+            download("brief-" + l.id.replace(".", "-") + ".md", briefText(l));
+          });
+          const mark = body.querySelector("[data-done]");
+          mark.addEventListener("click", () => {
+            if (done.has(l.id)) done.delete(l.id);
+            else done.add(l.id);
+            const on = done.has(l.id);
+            mark.setAttribute("aria-pressed", String(on));
+            mark.textContent = on ? "✓ Пройдено" : "Пройдено";
+            updateProgress();
+          });
+          wrap.appendChild(head);
+          wrap.appendChild(body);
+          list.appendChild(wrap);
+        });
+      }
+      function updateProgress() {
+        const n = done.size;
+        $("#progressBar").style.width = (n / LESSONS.length) * 100 + "%";
+        $("#progressText").textContent =
+          "Отмечено пройденными: " + n + " из " + LESSONS.length;
+      }
+      $("#filters").addEventListener("click", (e) => {
+        const b = e.target.closest("button[data-sec]");
+        if (!b) return;
+        filterSec = Number(b.dataset.sec);
+        [...$("#filters").querySelectorAll("button")].forEach((x) =>
+          x.setAttribute("aria-pressed", String(x === b)),
+        );
+        render();
+      });
+      $("#q").addEventListener("input", (e) => {
+        query = e.target.value.trim().toLowerCase();
+        render();
+      });
+      $("#expandAll").addEventListener("click", () => {
+        list.querySelectorAll(".lesson").forEach((w) => {
+          w.classList.add("open");
+          w.querySelector(".lesson-body").hidden = false;
+          w.querySelector(".lesson-head").setAttribute("aria-expanded", "true");
+        });
+      });
+      $("#collapseAll").addEventListener("click", () => {
+        list.querySelectorAll(".lesson").forEach((w) => {
+          w.classList.remove("open");
+          w.querySelector(".lesson-body").hidden = true;
+          w.querySelector(".lesson-head").setAttribute(
+            "aria-expanded",
+            "false",
+          );
+        });
+      });
+      function programText() {
+        let t =
+          "# Программа курса · Часть 1: с нуля до A1\n\n" +
+          "Курс: Изучаем немецкий язык: с нуля до C1\nСайт: BatorskyLab\n" +
+          "Сквозной герой: архитектор Антон, коллеги Frau Weber и Herr Brandt\n" +
+          "Формат: лекция в HTML → тренинг в чате → артефакт .md\n" +
+          "Отмечено пройденными: " +
+          done.size +
+          " из " +
+          LESSONS.length +
+          "\n\n" +
+          "## Части курса\n" +
+          PARTS.map((p) => "- " + p.t + " — " + p.d).join("\n") +
+          "\n\n";
+        SECTIONS.forEach((s) => {
+          t += "## Раздел 1." + s.n + " · " + s.title + "\n" + s.d + "\n\n";
+          LESSONS.filter((l) => l.sec === s.n).forEach((l) => {
+            t +=
+              "### Урок " +
+              l.id +
+              " · " +
+              l.title +
+              (done.has(l.id) ? " [пройдено]" : "") +
+              "\n" +
+              "- Файл: lessons/" +
+              l.slug +
+              ".html\n" +
+              "- Цель: " +
+              l.goal +
+              "\n" +
+              "- Ситуация героя: " +
+              l.story +
+              "\n" +
+              "- Лексика: " +
+              l.lex +
+              "\n" +
+              "- Грамматика: " +
+              l.gram +
+              "\n" +
+              "- Артефакт: " +
+              l.artifact +
+              " (" +
+              l.af +
+              ")\n" +
+              "- Критерий готовности: " +
+              l.crit +
+              "\n\n";
+          });
+        });
+        t +=
+          "## Экзамен\nЦель B2 после части 4. Удалённый формат — проверяемое допущение: подтверждается письмом из центра. " +
+          "План Б — центр в России, план В — выездная сессия. Гёте-Институт в России экзамены сейчас не проводит; «digital» у Гёте означает ноутбук в центре.\n";
+        return t;
+      }
+      $("#downloadProgram").addEventListener("click", () =>
+        download("programm-teil-1-0-a1.md", programText()),
+      );
+
+      /* --- меню и подсветка оглавления --- */
+      const menu = $("#menu");
+      menu.addEventListener("click", () => {
+        const open = $("#sidebar").classList.toggle("open");
+        menu.setAttribute("aria-expanded", String(open));
+        if (open) $("#sidebar").scrollIntoView({ block: "start" });
+      });
+      if ("IntersectionObserver" in window) {
+        const links = [...document.querySelectorAll(".sidenav a")];
+        const io = new IntersectionObserver(
+          (es) => {
+            const v = es
+              .filter((e) => e.isIntersecting)
+              .sort(
+                (a, b) => a.boundingClientRect.top - b.boundingClientRect.top,
+              );
+            if (v.length)
+              links.forEach((a) => {
+                if (a.hash === "#" + v[0].target.id)
+                  a.setAttribute("aria-current", "location");
+                else a.removeAttribute("aria-current");
+              });
+          },
+          { rootMargin: "-5% 0px -65% 0px" },
+        );
+        links.forEach((a) => {
+          const el = document.querySelector(a.hash);
+          if (el) io.observe(el);
+        });
+      }
+
+      render();
+      updateProgress();
+    </script>
+  </body>
+</html>
