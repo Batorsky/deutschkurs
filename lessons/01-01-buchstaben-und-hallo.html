@@ -1,0 +1,2673 @@
+<!doctype html>
+<!-- BatorskyLab · deutsch/lessons/01-01-buchstaben-und-hallo.html · аудио: deutsch/audio/01-01-01.mp3 … -->
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f2" />
+    <title>1.1 · Буквы, звуки и первое Hallo — BatorskyLab</title>
+    <meta
+      name="description"
+      content="Урок 1.1 курса немецкого языка: алфавит и умлауты, двенадцать правил чтения, тренажёр чтения и приветствий, глагол на втором месте, квиз и карточка чтения."
+    />
+    <style>
+      :root {
+        --bg: #f7f7f2;
+        --paper: #fff;
+        --ink: #242c29;
+        --muted: #727a74;
+        --line: #e1e5dd;
+        --green: #246c50;
+        --tint: #eaf2e9;
+        --red: #a53535;
+        --gold: #8b6a34;
+        --blue: #1554b0;
+        --serif:
+          "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+          "Times New Roman", serif;
+      }
+      * {
+        box-sizing: border-box;
+        scrollbar-width: thin;
+        scrollbar-color: #c6cec4 #eceee6;
+      }
+      ::-webkit-scrollbar {
+        width: 11px;
+        height: 11px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #eceee6;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #c6cec4;
+        border: 3px solid #eceee6;
+        border-radius: 99px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--green);
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 30px;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.8 system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+      }
+      a {
+        color: inherit;
+      }
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      textarea:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #77bba0;
+        outline-offset: 4px;
+      }
+      .skip {
+        position: fixed;
+        top: -90px;
+        left: 12px;
+        background: #fff;
+        padding: 10px;
+        z-index: 50;
+      }
+      .skip:focus {
+        top: 12px;
+      }
+      .sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        width: 265px;
+        padding: 28px 22px;
+        background: #eeefe8;
+        border-right: 1px solid var(--line);
+        overflow: auto;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+        font-weight: 750;
+        text-decoration: none;
+        letter-spacing: -0.8px;
+      }
+      .mark {
+        background: var(--ink);
+        color: #fff;
+        border-radius: 8px;
+        padding: 0 8px;
+        font-size: 18px;
+      }
+      .tri {
+        display: flex;
+        width: 34px;
+        height: 4px;
+        border-radius: 99px;
+        overflow: hidden;
+        margin: 14px 0 0;
+      }
+      .tri i {
+        flex: 1;
+      }
+      .tri i:nth-child(1) {
+        background: #2c332f;
+      }
+      .tri i:nth-child(2) {
+        background: #b23b32;
+      }
+      .tri i:nth-child(3) {
+        background: #d8a531;
+      }
+      .eyebrow {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1.6px;
+        font-weight: 700;
+        color: var(--green);
+      }
+      .course {
+        font-size: 15px;
+        font-weight: 650;
+        margin: 26px 0 10px;
+      }
+      .small {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .sidenav {
+        display: grid;
+        gap: 4px;
+        margin-top: 16px;
+      }
+      .sidenav a {
+        font-size: 13px;
+        color: #616b63;
+        text-decoration: none;
+        padding: 9px 11px;
+        border-radius: 8px;
+      }
+      .sidenav a:hover,
+      .sidenav a[aria-current] {
+        background: #fff;
+        color: var(--green);
+      }
+      .sidenav a small {
+        color: var(--muted);
+        margin-right: 9px;
+      }
+      .sidefoot {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      main {
+        margin-left: 265px;
+      }
+      .topbar {
+        display: flex;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 20px 35px;
+        border-bottom: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .topbar a {
+        text-decoration: none;
+      }
+      .menu {
+        display: none;
+      }
+      .content {
+        max-width: 940px;
+        margin: auto;
+        padding: 54px 42px 70px;
+      }
+      h1 {
+        font-family: var(--serif);
+        font-size: clamp(36px, 4.6vw, 58px);
+        line-height: 1.08;
+        letter-spacing: -1.6px;
+        font-weight: 600;
+        margin: 21px 0;
+      }
+      h1 em {
+        font-style: italic;
+        color: var(--green);
+      }
+      h2 {
+        font-family: var(--serif);
+        font-size: 28px;
+        line-height: 1.3;
+        letter-spacing: -0.6px;
+        margin: 0 0 20px;
+        font-weight: 600;
+      }
+      h3 {
+        font-size: 17px;
+        line-height: 1.5;
+        margin: 26px 0 10px;
+      }
+      .lead {
+        font-size: 19px;
+        color: #59625b;
+      }
+      .de {
+        font-family: var(--serif);
+        font-style: italic;
+      }
+      .big-de {
+        font-family: var(--serif);
+        font-size: 22px;
+        line-height: 1.6;
+      }
+      .meta {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        border-bottom: 1px solid var(--line);
+        padding: 8px 0 26px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .section {
+        margin-top: 48px;
+      }
+      p {
+        margin: 0 0 18px;
+      }
+      ul,
+      ol {
+        padding-left: 22px;
+      }
+      li {
+        margin: 7px 0;
+      }
+      code {
+        font:
+          13px/1.6 ui-monospace,
+          monospace;
+        background: #f0f3ec;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 1px 5px;
+      }
+      .callout {
+        background: var(--tint);
+        border-left: 3px solid var(--green);
+        border-radius: 0 10px 10px 0;
+        padding: 22px 25px;
+        margin: 26px 0;
+      }
+      .callout p:last-child {
+        margin: 0;
+      }
+      .callout.warn {
+        background: #f8f2e6;
+        border-left-color: var(--gold);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 14px;
+        padding: 22px;
+      }
+      .card p,
+      .card li {
+        font-size: 14px;
+      }
+      .card p:last-child {
+        margin: 0;
+      }
+      .label {
+        display: block;
+        margin-bottom: 12px;
+      }
+      .fact {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--green);
+      }
+      .future {
+        color: var(--gold);
+      }
+      .outcomes {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 15px;
+        padding: 24px;
+        margin: 30px 0;
+      }
+      .outcomes ul {
+        font-size: 14px;
+        margin-bottom: 0;
+      }
+      .quote {
+        font-size: 19px;
+        line-height: 1.8;
+        margin: 25px 0;
+        padding-left: 22px;
+        border-left: 2px solid #a8bca7;
+      }
+      .table-wrap {
+        overflow: auto;
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        background: #fff;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+        min-width: 560px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 14px 16px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: var(--muted);
+        background: #f0f3ec;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      .panel {
+        margin: 28px 0;
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 16px;
+        padding: 24px;
+      }
+      .toggle {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 15px 0 20px;
+      }
+      .toggle button,
+      .btn {
+        border: 1px solid var(--line);
+        padding: 10px 16px;
+        border-radius: 9px;
+        font-size: 13px;
+        background: #fff;
+        color: var(--ink);
+        text-decoration: none;
+        display: inline-block;
+      }
+      .toggle button:hover,
+      .btn:hover {
+        border-color: #a8bca7;
+      }
+      .toggle button[aria-pressed="true"] {
+        background: var(--green);
+        border-color: var(--green);
+        color: #fff;
+      }
+      .primary {
+        background: var(--green);
+        color: #fff;
+        border-color: var(--green);
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      /* алфавит */
+      .alpha {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(58px, 1fr));
+        gap: 7px;
+        margin: 16px 0 20px;
+      }
+      .alpha button {
+        border: 1px solid var(--line);
+        background: #fafbf8;
+        border-radius: 9px;
+        padding: 9px 4px;
+        font-family: var(--serif);
+        font-size: 19px;
+        line-height: 1.2;
+        transition: 0.12s;
+      }
+      .alpha button:hover {
+        border-color: var(--green);
+        color: var(--green);
+      }
+      .alpha button[aria-pressed="true"] {
+        background: var(--green);
+        border-color: var(--green);
+        color: #fff;
+      }
+      .alpha button.uml {
+        background: #f6efe1;
+        border-color: #e0cfa8;
+      }
+      .alpha button.uml[aria-pressed="true"] {
+        background: var(--gold);
+        border-color: var(--gold);
+        color: #fff;
+      }
+      .detail {
+        border: 1px solid var(--line);
+        background: #fafbf8;
+        border-radius: 12px;
+        padding: 18px 20px;
+      }
+      .detail .letter {
+        font-family: var(--serif);
+        font-size: 38px;
+        line-height: 1;
+        color: var(--green);
+        float: left;
+        margin: 0 18px 6px 0;
+      }
+      .detail p {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      .detail p:last-child {
+        margin: 0;
+      }
+      /* правила */
+      .ruleview {
+        border: 1px solid #8da88b;
+        background: var(--tint);
+        border-radius: 13px;
+        padding: 20px;
+      }
+      .ruleview h3 {
+        margin: 0 0 10px;
+        font-size: 18px;
+      }
+      .words {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 10px;
+        margin: 14px 0 0;
+      }
+      .word {
+        background: #fff;
+        border: 1px solid #cfe0d3;
+        border-radius: 10px;
+        padding: 12px;
+      }
+      .word b {
+        display: block;
+        font-family: var(--serif);
+        font-size: 19px;
+        font-style: italic;
+      }
+      .word span {
+        display: block;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .note {
+        font-size: 13px;
+        color: #4c574f;
+        margin: 14px 0 0;
+      }
+      /* тренажёр */
+      .trainer {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 16px;
+        padding: 24px;
+        margin: 26px 0;
+      }
+      .trainer-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: center;
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 14px;
+      }
+      .bar {
+        height: 7px;
+        border-radius: 99px;
+        background: #eceee6;
+        overflow: hidden;
+        flex: 1;
+        min-width: 110px;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        width: 0;
+        background: linear-gradient(90deg, var(--green), #4d9c76);
+        transition: width 0.3s;
+      }
+      .task {
+        font-size: 15px;
+        margin: 0 0 14px;
+      }
+      .opts {
+        display: grid;
+        gap: 8px;
+      }
+      .opt {
+        text-align: left;
+        border: 1px solid var(--line);
+        background: #fafbf8;
+        border-radius: 10px;
+        padding: 13px 15px;
+        font-size: 15px;
+        line-height: 1.5;
+        display: flex;
+        gap: 11px;
+        align-items: flex-start;
+      }
+      .opt:hover {
+        border-color: var(--green);
+      }
+      .opt .k {
+        font:
+          700 11px/1.5 ui-monospace,
+          monospace;
+        color: var(--muted);
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 1px 6px;
+        flex-shrink: 0;
+      }
+      .opt.right {
+        border-color: var(--green);
+        background: var(--tint);
+      }
+      .opt.wrong {
+        border-color: var(--red);
+        background: #fbeeee;
+      }
+      .opt:disabled {
+        cursor: default;
+      }
+      .fb {
+        font-size: 13.5px;
+        margin: 14px 0 0;
+        padding: 12px 14px;
+        border-radius: 10px;
+        background: #f4f6f1;
+        border-left: 3px solid var(--green);
+      }
+      .fb.bad {
+        background: #fbeeee;
+        border-left-color: var(--red);
+      }
+      /* позиции глагола */
+      .satz {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 16px 0 12px;
+        font-family: var(--serif);
+        font-size: 22px;
+      }
+      .tok {
+        position: relative;
+        border: 1px solid var(--line);
+        background: #fafbf8;
+        border-radius: 9px;
+        padding: 6px 11px;
+      }
+      .tok b {
+        position: absolute;
+        top: -9px;
+        left: 7px;
+        font:
+          700 9px/1 ui-monospace,
+          monospace;
+        color: var(--muted);
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 2px 4px;
+      }
+      .tok.verb {
+        background: var(--tint);
+        border-color: #8da88b;
+        color: var(--green);
+        font-weight: 600;
+      }
+      /* аудио */
+      .audio {
+        border: 1px solid var(--line);
+        background: #fff;
+        border-radius: 14px;
+        padding: 20px;
+        margin: 18px 0;
+      }
+      .audio h3 {
+        margin: 0 0 6px;
+        font-size: 16px;
+      }
+      .audio audio {
+        width: 100%;
+        margin: 12px 0 0;
+      }
+      .audio-note {
+        font-size: 13px;
+        background: #f8f2e6;
+        border-left: 3px solid var(--gold);
+        border-radius: 0 10px 10px 0;
+        padding: 12px 14px;
+        margin: 12px 0 0;
+      }
+      .script {
+        font-family: var(--serif);
+        font-size: 16px;
+        line-height: 1.9;
+        background: #fafbf8;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin: 12px 0 0;
+        white-space: pre-line;
+      }
+      /* квиз */
+      .quiz,
+      .practice,
+      .materials {
+        margin-top: 48px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 30px;
+        background: #fff;
+      }
+      .quiz > .eyebrow,
+      .practice > .eyebrow,
+      .materials > .eyebrow {
+        display: block;
+        margin-bottom: 12px;
+      }
+      fieldset {
+        border: 0;
+        padding: 0;
+        margin: 28px 0;
+        min-width: 0;
+      }
+      legend {
+        padding: 0;
+        font-weight: 650;
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 12px;
+        width: 100%;
+      }
+      .option {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        padding: 14px;
+        margin: 8px 0;
+        font-size: 14px;
+        line-height: 1.6;
+        cursor: pointer;
+      }
+      .option:has(input:checked) {
+        border-color: var(--green);
+        background: var(--tint);
+      }
+      input[type="radio"] {
+        accent-color: var(--green);
+        margin-top: 5px;
+        flex-shrink: 0;
+      }
+      .feedback {
+        font-size: 13px;
+        margin-top: 12px;
+      }
+      .right .feedback {
+        color: var(--green);
+      }
+      .wrong .feedback {
+        color: var(--red);
+      }
+      .result {
+        font-size: 14px;
+        font-weight: 650;
+        margin: 18px 0 0;
+      }
+      .practice li {
+        font-size: 14px;
+      }
+      .checks {
+        display: grid;
+        gap: 10px;
+        margin: 20px 0;
+      }
+      .checks label {
+        display: flex;
+        gap: 10px;
+        font-size: 13px;
+      }
+      .checks input {
+        accent-color: var(--green);
+        align-self: start;
+        margin-top: 7px;
+      }
+      details {
+        margin: 22px 0 0;
+      }
+      summary {
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 650;
+        color: var(--green);
+      }
+      textarea {
+        display: block;
+        width: 100%;
+        min-height: 340px;
+        border: 1px solid var(--line);
+        background: #fafbf8;
+        border-radius: 9px;
+        padding: 15px;
+        font:
+          13px/1.8 ui-monospace,
+          monospace;
+        resize: vertical;
+        margin: 12px 0 16px;
+      }
+      .resource {
+        display: block;
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+        padding: 16px 0;
+        font-size: 14px;
+      }
+      .resource:last-of-type {
+        border: 0;
+      }
+      .resource span {
+        display: block;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .resource:hover strong {
+        text-decoration: underline;
+      }
+      .next {
+        border-top: 1px solid var(--line);
+        margin-top: 38px;
+        padding-top: 25px;
+      }
+      .next p {
+        font-size: 14px;
+      }
+      .next button:disabled {
+        cursor: not-allowed;
+        color: var(--muted);
+        background: #eeefe8;
+      }
+      .foot {
+        border-top: 1px solid var(--line);
+        margin-top: 36px;
+        padding-top: 20px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 1050px) {
+        .sidebar {
+          width: 230px;
+          padding: 26px 16px;
+        }
+        main {
+          margin-left: 230px;
+        }
+        .content {
+          padding: 40px 26px;
+        }
+      }
+      @media (max-width: 800px) {
+        .sidebar {
+          display: none;
+          position: static;
+          width: 100%;
+        }
+        .sidebar.open {
+          display: block;
+        }
+        main {
+          margin: 0;
+        }
+        .menu {
+          display: block;
+          background: none;
+          border: 0;
+          font-size: 12px;
+          color: var(--green);
+          padding: 0;
+        }
+        .content {
+          padding: 34px 22px 50px;
+        }
+        .topbar {
+          padding: 18px 22px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .quiz,
+        .practice,
+        .materials,
+        .panel,
+        .trainer {
+          padding: 20px;
+        }
+        .lead {
+          font-size: 17px;
+        }
+        .satz {
+          font-size: 19px;
+        }
+        .alpha {
+          grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          transition: none !important;
+        }
+      }
+      @media print {
+        .sidebar,
+        .topbar,
+        .actions,
+        .toggle,
+        .skip,
+        .next button,
+        .alpha,
+        .trainer,
+        audio {
+          display: none !important;
+        }
+        main {
+          margin: 0;
+        }
+        .content {
+          padding: 0;
+          max-width: none;
+        }
+        body {
+          background: #fff;
+        }
+        .card,
+        .panel,
+        .audio,
+        .ruleview {
+          break-inside: avoid;
+        }
+        .table-wrap {
+          overflow: visible;
+        }
+        table {
+          min-width: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#lesson" class="skip">К материалу урока</a>
+
+    <aside class="sidebar" id="sidebar" aria-label="Содержание урока">
+      <a class="brand" href="../../index.html"
+        ><span class="mark" aria-hidden="true">B</span>BatorskyLab</a
+      >
+      <span class="tri" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div class="course">Изучаем немецкий язык: с нуля до C1</div>
+      <p class="small">
+        Часть 1 · с нуля до A1<br />Урок 1.1 · Буквы, звуки и первое Hallo
+      </p>
+      <span class="eyebrow">В этом уроке</span>
+      <nav class="sidenav">
+        <a href="#goals"><small>01</small>Что вы освоите</a>
+        <a href="#case"><small>02</small>Первый день Антона</a>
+        <a href="#alphabet"><small>03</small>Алфавит и умлауты</a>
+        <a href="#rules"><small>04</small>Двенадцать правил чтения</a>
+        <a href="#lesen"><small>05</small>Тренажёр чтения</a>
+        <a href="#greeting"><small>06</small>Приветствие и прощание</a>
+        <a href="#satz"><small>07</small>Глагол на втором месте</a>
+        <a href="#quiz"><small>08</small>Квиз</a>
+        <a href="#practice"><small>09</small>Практика</a>
+        <a href="#materials"><small>10</small>Материалы</a>
+      </nav>
+      <div class="sidefoot">
+        Сквозной герой: архитектор Антон.<br />Коллеги: Frau Weber и Herr
+        Brandt.
+      </div>
+    </aside>
+
+    <main id="lesson">
+      <header class="topbar">
+        <button
+          id="menu"
+          class="menu"
+          aria-expanded="false"
+          aria-controls="sidebar"
+        >
+          ☰ Содержание
+        </button>
+        <a href="../index.html">← К карте курса</a>
+        <a href="#practice">К практике ↗</a>
+      </header>
+
+      <div class="content">
+        <header>
+          <span class="eyebrow">Часть 01 / Урок 1.1</span>
+          <h1>Сначала звук.<br /><em>Потом буква.</em></h1>
+          <p class="lead">
+            Немецкое слово почти всегда читается по правилу. Разберём алфавит,
+            четыре особенные буквы и двенадцать правил чтения — и в конце урока
+            Антон поздоровается с Frau Weber, не угадывая произношение.
+          </p>
+          <div class="meta">
+            <span>Сквозной кейс · Антон в бюро</span>
+            <span>2 тренажёра</span>
+            <span>6 вопросов</span>
+            <span>Артефакт · Карточка чтения</span>
+          </div>
+        </header>
+
+        <section class="outcomes" id="goals">
+          <h2>Что вы освоите</h2>
+          <ul>
+            <li>
+              Назовёте буквы алфавита и четыре особенные буквы: ä, ö, ü, ß.
+            </li>
+            <li>
+              Прочитаете незнакомое слово по правилам, а не наугад: ei и ie, eu
+              и äu, sch, sp и st, ch, z, v и w.
+            </li>
+            <li>
+              Отличите долгую гласную от короткой и объясните, зачем в слове
+              немая h.
+            </li>
+            <li>
+              Выберете приветствие и прощание по ситуации и не спутаете du и
+              Sie.
+            </li>
+            <li>
+              Скажете три первые фразы о себе, поставив глагол на второе место.
+            </li>
+            <li>
+              Соберёте карточку чтения: двадцать слов с правилом и подсказкой
+              произношения.
+            </li>
+          </ul>
+        </section>
+
+        <article>
+          <section class="section" id="case">
+            <span class="eyebrow label">01 / Исходная точка</span>
+            <h2>Первый день Антона в бюро</h2>
+            <p>
+              Антон — архитектор. Сегодня он впервые входит в немецкое бюро: в
+              коридоре его встречает Frau Weber, руководитель проекта. Она
+              говорит:
+              <span class="de"
+                >Guten Morgen! Ich heiße Anna Weber. Wie heißen Sie?</span
+              >
+            </p>
+            <p>
+              Антон узнаёт почти все буквы. Но читает он их по-русски — и слово
+              <span class="de">Zeit</span> превращается в «зейт»,
+              <span class="de">Vater</span> в «ватер», а
+              <span class="de">ich</span> в «ик». Собеседник понимает его с
+              трудом, хотя слова выбраны правильные.
+            </p>
+            <div class="grid">
+              <div class="card">
+                <span class="fact label">Переносится из русского</span>
+                <h3>Латиница и часть звуков</h3>
+                <p>
+                  Буквы знакомы, многие звуки совпадают:
+                  <span class="de">Mutter</span>, <span class="de">Name</span>,
+                  <span class="de">Plan</span>. Читать с нуля не нужно — нужно
+                  переучить несколько сочетаний.
+                </p>
+              </div>
+              <div class="card">
+                <span class="fact future label">Требует переучивания</span>
+                <h3>Сочетания букв и вежливая форма</h3>
+                <p>
+                  ei и ie, eu и äu, sch, sp и st, ch, z, v и w читаются не так,
+                  как подсказывает русская привычка. Плюс вежливое Sie, которого
+                  в русском нет как отдельной формы.
+                </p>
+              </div>
+            </div>
+            <div class="callout">
+              <strong>Принцип курса:</strong> каждый урок добавляет один
+              артефакт и один проверяемый навык. Сегодня навык — прочитать вслух
+              незнакомое слово и объяснить, какое правило сработало.
+            </div>
+            <p class="small">
+              Русские подсказки произношения в уроке — приближение, а не точный
+              звук. Они помогают начать; точный образец слушайте в аудио или у
+              носителя.
+            </p>
+          </section>
+
+          <section class="section" id="alphabet">
+            <span class="eyebrow label">02 / Тридцать знаков</span>
+            <h2>Алфавит и четыре особенные буквы</h2>
+            <p>
+              В немецком алфавите 26 основных букв, как в английском. К ним
+              добавляются три умлаута — ä, ö, ü — и особая буква ß, которая
+              называется «эсцет». Нажмите на букву: появится её название, пример
+              и подсказка.
+            </p>
+            <div class="panel">
+              <span class="eyebrow">Нажмите букву</span>
+              <div
+                class="alpha"
+                id="alpha"
+                role="group"
+                aria-label="Алфавит"
+              ></div>
+              <div class="detail" id="alphaDetail" aria-live="polite"></div>
+              <p class="note">
+                Названия букв даны русскими подсказками приблизительно. Умлауты
+                выделены цветом: в словаре они считаются вариантами a, o, u, но
+                звук меняют полностью.
+              </p>
+            </div>
+            <div class="callout warn">
+              <strong>Два звука, которых нет в русском.</strong> Ö и Ü
+              произносятся с округлёнными губами: скажите «э», не разжимая губ в
+              улыбку, а затем округлите их — получится ö. То же с «и» даст ü. Не
+              заменяйте их на «о» и «у»: <span class="de">schon</span> — «уже»,
+              <span class="de">schön</span> — «красиво».
+            </div>
+            <h3>Существительные — всегда с большой буквы и с артиклем</h3>
+            <p>
+              В немецком все существительные пишутся с заглавной буквы:
+              <span class="de">der Plan</span>,
+              <span class="de">die Zeichnung</span>,
+              <span class="de">das Büro</span>. Артикль — часть слова, учите
+              сразу вместе с ним. Род немецкого слова часто не совпадает с
+              русским: <span class="de">das Mädchen</span> — «девочка», средний
+              род.
+            </p>
+          </section>
+
+          <section class="section" id="rules">
+            <span class="eyebrow label">03 / Ядро урока</span>
+            <h2>Двенадцать правил чтения</h2>
+            <p>
+              Немецкое чтение устроено честнее английского: правило работает
+              почти всегда. Ниже — двенадцать правил, которые закрывают
+              большинство слов уровня A1. Переключайте их и читайте примеры
+              вслух.
+            </p>
+            <div class="panel">
+              <span class="eyebrow">Выберите правило</span>
+              <div
+                class="toggle"
+                id="ruleTabs"
+                role="group"
+                aria-label="Правила чтения"
+              ></div>
+              <div class="ruleview" id="ruleView" aria-live="polite"></div>
+            </div>
+            <div class="audio" data-audio>
+              <h3>Аудио 1 · Алфавит</h3>
+              <p class="small">
+                Файл проекта: <code>deutsch/audio/01-01-01.mp3</code>
+              </p>
+              <audio
+                controls
+                preload="metadata"
+                src="../audio/01-01-01.mp3"
+              ></audio>
+              <div class="actions" style="margin-top: 12px">
+                <a
+                  class="btn"
+                  data-dl
+                  hidden
+                  download
+                  href="../audio/01-01-01.mp3"
+                  >Скачать аудио ↓</a
+                >
+              </div>
+              <p class="audio-note" hidden>
+                Файл аудио пока не добавлен в проект. Прочитайте текст ниже
+                вслух сами и сверьтесь с внешним материалом:
+                <a
+                  href="https://learngerman.dw.com/en/beginners/s-62078399"
+                  target="_blank"
+                  rel="noopener"
+                  >DW · уровни A1–A2 ↗</a
+                >.
+              </p>
+              <details open>
+                <summary>Текст для озвучки</summary>
+                <div class="script">
+                  A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U,
+                  V, W, X, Y, Z. Ä, Ö, Ü, ß.
+                </div>
+              </details>
+            </div>
+            <h3>Долгая или короткая гласная</h3>
+            <p>
+              Долготу видно по написанию. Три подсказки: немая h после гласной,
+              двойная гласная, одна согласная после гласной. Удвоенная
+              согласная, наоборот, говорит о краткости.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption
+                  class="small"
+                  style="text-align: left; padding: 12px 16px"
+                >
+                  Пары для чтения вслух. Подсказки приблизительные, двоеточие
+                  обозначает долготу.
+                </caption>
+                <thead>
+                  <tr>
+                    <th>Долгая</th>
+                    <th>Короткая</th>
+                    <th>Что видно в написании</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="de">Bahn</span> — ба:н, «железная дорога»
+                    </td>
+                    <td><span class="de">Ball</span> — бал, «мяч»</td>
+                    <td>Немая h удлиняет; двойная ll укорачивает.</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Beet</span> — бе:т, «грядка»</td>
+                    <td><span class="de">Bett</span> — бет, «кровать»</td>
+                    <td>Двойная гласная ee — долгая; двойная tt — короткая.</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Ofen</span> — о:фен, «печь»</td>
+                    <td><span class="de">offen</span> — офен, «открытый»</td>
+                    <td>Одна f против двойной ff.</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Hut</span> — ху:т, «шляпа»</td>
+                    <td><span class="de">Hütte</span> — хюте, «хижина»</td>
+                    <td>Двойная tt и умлаут меняют и звук, и долготу.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="section" id="lesen">
+            <span class="eyebrow label">04 / Проверка правила</span>
+            <h2>Тренажёр чтения: десять слов</h2>
+            <p>
+              Слово дано по-немецки. Выберите, как оно звучит. Сначала примените
+              правило, потом смотрите ответ: угадывание здесь не тренирует
+              навык.
+            </p>
+            <div class="trainer" id="trainerLesen"></div>
+            <div class="audio" data-audio>
+              <h3>Аудио 2 · Десять слов тренажёра</h3>
+              <p class="small">
+                Файл проекта: <code>deutsch/audio/01-01-02.mp3</code>
+              </p>
+              <audio
+                controls
+                preload="metadata"
+                src="../audio/01-01-02.mp3"
+              ></audio>
+              <div class="actions" style="margin-top: 12px">
+                <a
+                  class="btn"
+                  data-dl
+                  hidden
+                  download
+                  href="../audio/01-01-02.mp3"
+                  >Скачать аудио ↓</a
+                >
+              </div>
+              <p class="audio-note" hidden>
+                Файл аудио пока не добавлен в проект. Текст ниже — готовый
+                скрипт для записи; слушать образец можно во внешних материалах
+                урока.
+              </p>
+              <details open>
+                <summary>Текст для озвучки</summary>
+                <div class="script">
+                  neun – sieben – Schule – sprechen – Buch – ich – Zeit – Vater
+                  – Häuser – Uhr.
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="section" id="greeting">
+            <span class="eyebrow label">05 / Первая ситуация</span>
+            <h2>Приветствие, прощание и вежливое Sie</h2>
+            <p>
+              Немецкий различает две формы обращения:
+              <span class="de">du</span> — «ты», для близких, друзей и часто для
+              молодых коллег; <span class="de">Sie</span> — вежливое «Вы»,
+              пишется с большой буквы. По умолчанию со незнакомыми взрослыми и с
+              руководителем — Sie, пока не предложат du.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Фраза</th>
+                    <th>Когда</th>
+                    <th>Регистр</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="de">Guten Morgen!</span></td>
+                    <td>Утро, примерно до десяти-одиннадцати</td>
+                    <td>Нейтрально, подходит и для Sie</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Guten Tag!</span></td>
+                    <td>День, самый универсальный вариант</td>
+                    <td>Нейтрально и вежливо</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Guten Abend!</span></td>
+                    <td>Вечер, при встрече</td>
+                    <td>Нейтрально и вежливо</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Hallo!</span></td>
+                    <td>Любое время, при встрече</td>
+                    <td>Неформально, с du</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Gute Nacht!</span></td>
+                    <td>Только перед сном, не при встрече</td>
+                    <td>Неформально</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Auf Wiedersehen!</span></td>
+                    <td>Прощание</td>
+                    <td>Вежливо, для Sie</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Tschüss!</span></td>
+                    <td>Прощание</td>
+                    <td>Неформально, с du</td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Bis morgen! Bis später!</span></td>
+                    <td>Прощание, когда увидитесь снова</td>
+                    <td>Нейтрально-неформально</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout warn">
+              <strong>Частая ошибка.</strong>
+              <span class="de">Gute Nacht</span> — не вечернее приветствие. Это
+              пожелание перед сном. Вечером при встрече говорят
+              <span class="de">Guten Abend</span>.
+            </div>
+            <p>
+              Региональные варианты вы услышите обязательно:
+              <span class="de">Grüß Gott</span> в Баварии и Австрии,
+              <span class="de">Moin</span> на севере,
+              <span class="de">Servus</span> на юге. Узнавать их полезно,
+              начинать самому безопаснее с <span class="de">Guten Tag</span> или
+              <span class="de">Hallo</span>.
+            </p>
+            <div class="trainer" id="trainerGruss"></div>
+            <div class="audio" data-audio>
+              <h3>Аудио 3 · Диалог в коридоре</h3>
+              <p class="small">
+                Файл проекта: <code>deutsch/audio/01-01-03.mp3</code>
+              </p>
+              <audio
+                controls
+                preload="metadata"
+                src="../audio/01-01-03.mp3"
+              ></audio>
+              <div class="actions" style="margin-top: 12px">
+                <a
+                  class="btn"
+                  data-dl
+                  hidden
+                  download
+                  href="../audio/01-01-03.mp3"
+                  >Скачать аудио ↓</a
+                >
+              </div>
+              <p class="audio-note" hidden>
+                Файл аудио пока не добавлен в проект. Прочитайте диалог по ролям
+                вслух — это и есть тренировка урока.
+              </p>
+              <details open>
+                <summary>Текст для озвучки</summary>
+                <div class="script">
+                  — Guten Morgen! Ich heiße Anna Weber. Wie heißen Sie? — Guten
+                  Morgen, Frau Weber. Ich heiße Anton. Ich bin Architekt. —
+                  Willkommen im Büro! — Danke schön. Bis später! — Bis später!
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="section" id="satz">
+            <span class="eyebrow label">06 / Первая грамматика</span>
+            <h2>Глагол стоит на втором месте</h2>
+            <p>
+              Три фразы, которых хватает на первое знакомство:
+              <span class="de">Ich heiße Anton.</span> — «Меня зовут Антон»,
+              <span class="de">Ich bin Architekt.</span> — «Я архитектор»,
+              <span class="de">Ich komme aus Russland.</span> — «Я из России».
+              Во всех трёх спрягаемый глагол стоит на второй позиции.
+            </p>
+            <div class="panel">
+              <span class="eyebrow">Сравните четыре случая</span>
+              <div
+                class="toggle"
+                id="satzTabs"
+                role="group"
+                aria-label="Типы предложений"
+              ></div>
+              <div class="satz" id="satzView" aria-live="polite"></div>
+              <p class="note" id="satzNote"></p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <caption
+                  class="small"
+                  style="text-align: left; padding: 12px 16px"
+                >
+                  Три глагола урока в трёх формах. Sie с большой буквы —
+                  вежливое «Вы».
+                </caption>
+                <thead>
+                  <tr>
+                    <th>Местоимение</th>
+                    <th>sein — быть</th>
+                    <th>heißen — называться</th>
+                    <th>kommen — приезжать</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="de">ich</span> — я</td>
+                    <td><span class="de">ich bin</span></td>
+                    <td><span class="de">ich heiße</span></td>
+                    <td><span class="de">ich komme</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">du</span> — ты</td>
+                    <td><span class="de">du bist</span></td>
+                    <td><span class="de">du heißt</span></td>
+                    <td><span class="de">du kommst</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="de">Sie</span> — Вы</td>
+                    <td><span class="de">Sie sind</span></td>
+                    <td><span class="de">Sie heißen</span></td>
+                    <td><span class="de">Sie kommen</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small">
+              Профессия называется без артикля:
+              <span class="de">Ich bin Architekt</span>, а не «Ich bin ein
+              Architekt». Маленькое <span class="de">sie</span> означает «она»
+              или «они» — вежливое «Вы» всегда с большой буквы.
+            </p>
+          </section>
+
+          <section class="quiz" id="quiz" aria-labelledby="quizTitle">
+            <span class="eyebrow">Проверка понимания</span>
+            <h2 id="quizTitle">Шесть вопросов перед практикой</h2>
+            <p class="small">
+              Один ответ в каждом вопросе. После проверки выбор можно исправить
+              и проверить снова.
+            </p>
+            <form id="quizForm">
+              <fieldset
+                class="question"
+                data-answer="1"
+                data-explanation="Сочетание ie читается как долгое «и»: sieben — «зибен». Подсказка: смотрите на вторую букву сочетания."
+              >
+                <legend>
+                  1. Как читается ie в слове <span class="de">sieben</span>?
+                </legend>
+                <label class="option"
+                  ><input type="radio" name="q0" value="0" /><span
+                    >Как «ай».</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q0" value="1" /><span
+                    >Как долгое «и».</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q0" value="2" /><span
+                    >Как «эй».</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q0" value="3" /><span
+                    >Как короткое «э».</span
+                  ></label
+                >
+                <p class="feedback"></p>
+              </fieldset>
+              <fieldset
+                class="question"
+                data-answer="2"
+                data-explanation="В начале слова или корня sp и st читаются «шп» и «шт»: sprechen, Stadt, spät. В середине слова вроде Fenster этого не происходит."
+              >
+                <legend>2. Что верно про sp и st в начале слова?</legend>
+                <label class="option"
+                  ><input type="radio" name="q1" value="0" /><span
+                    >Всегда читаются «сп» и «ст».</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q1" value="1" /><span
+                    >Читаются «шп» и «шт» только в конце слова.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q1" value="2" /><span
+                    >Читаются «шп» и «шт»: sprechen, Stadt.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q1" value="3" /><span
+                    >Буква s в них не читается вовсе.</span
+                  ></label
+                >
+                <p class="feedback"></p>
+              </fieldset>
+              <fieldset
+                class="question"
+                data-answer="0"
+                data-explanation="Немецкая z всегда читается как «ц»: Zeit — «цайт». Звук «з» даёт буква s перед гласной: Sonne, sagen."
+              >
+                <legend>3. В каком слове есть звук «ц»?</legend>
+                <label class="option"
+                  ><input type="radio" name="q2" value="0" /><span
+                    ><span class="de">Zeit</span></span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q2" value="1" /><span
+                    ><span class="de">Sonne</span></span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q2" value="2" /><span
+                    ><span class="de">wir</span></span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q2" value="3" /><span
+                    ><span class="de">sehr</span></span
+                  ></label
+                >
+                <p class="feedback"></p>
+              </fieldset>
+              <fieldset
+                class="question"
+                data-answer="3"
+                data-explanation="Gute Nacht говорят перед сном. Вечером при встрече — Guten Abend, а прощаются вежливо Auf Wiedersehen."
+              >
+                <legend>
+                  4. Когда уместно <span class="de">Gute Nacht</span>?
+                </legend>
+                <label class="option"
+                  ><input type="radio" name="q3" value="0" /><span
+                    >При встрече вечером в офисе.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q3" value="1" /><span
+                    >Как вежливое прощание с руководителем.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q3" value="2" /><span
+                    >Вместо Guten Tag в любое время.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q3" value="3" /><span
+                    >Когда человек идёт спать.</span
+                  ></label
+                >
+                <p class="feedback"></p>
+              </fieldset>
+              <fieldset
+                class="question"
+                data-answer="1"
+                data-explanation="В повествовательном предложении спрягаемый глагол стоит на второй позиции: Ich komme aus Russland. Первое место занимает подлежащее или обстоятельство."
+              >
+                <legend>
+                  5. Где стоит глагол в предложении
+                  <span class="de">Ich komme aus Russland</span>?
+                </legend>
+                <label class="option"
+                  ><input type="radio" name="q4" value="0" /><span
+                    >На первом месте.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q4" value="1" /><span
+                    >На втором месте.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q4" value="2" /><span
+                    >В самом конце.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q4" value="3" /><span
+                    >Место свободное.</span
+                  ></label
+                >
+                <p class="feedback"></p>
+              </fieldset>
+              <fieldset
+                class="question"
+                data-answer="2"
+                data-explanation="Немая h после гласной не читается, но показывает долготу: Uhr, sehr, Bahn. Удвоенная согласная, наоборот, означает краткость: Bett, offen."
+              >
+                <legend>
+                  6. Что делает h после гласной в слове
+                  <span class="de">Uhr</span>?
+                </legend>
+                <label class="option"
+                  ><input type="radio" name="q5" value="0" /><span
+                    >Читается как «х».</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q5" value="1" /><span
+                    >Превращает гласную в умлаут.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q5" value="2" /><span
+                    >Не читается и удлиняет гласную.</span
+                  ></label
+                >
+                <label class="option"
+                  ><input type="radio" name="q5" value="3" /><span
+                    >Указывает на краткость гласной.</span
+                  ></label
+                >
+                <p class="feedback"></p>
+              </fieldset>
+              <div class="actions">
+                <button type="submit" class="btn primary">
+                  Проверить ответы →
+                </button>
+                <button type="reset" class="btn">Начать заново</button>
+              </div>
+              <p
+                id="result"
+                class="result"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </section>
+
+          <section class="practice" id="practice">
+            <span class="eyebrow">Артефакт урока</span>
+            <h2>Карточка чтения на одну страницу</h2>
+            <p>
+              Двадцать слов, прочитанных вслух, с пометкой правила и подсказкой
+              произношения. Десять слов уже стоят в шаблоне как пример —
+              замените или дополните их своими. Ценность карточки в том, что вы
+              объясняете правило, а не запоминаете звучание отдельного слова.
+            </p>
+            <ol>
+              <li>
+                <strong>Двадцать слов:</strong> немецкое слово, перевод,
+                подсказка произношения, номер правила.
+              </li>
+              <li>
+                <strong>Пять правил своими словами:</strong> формулировка,
+                которую вы понимаете без учебника.
+              </li>
+              <li>
+                <strong>Три приветствия и три прощания:</strong> с пометкой du
+                или Sie.
+              </li>
+              <li>
+                <strong>Три фразы о себе:</strong> имя, профессия, откуда вы.
+                Глагол на втором месте.
+              </li>
+              <li>
+                <strong>Что вызвало затруднение:</strong> конкретные звуки и
+                сочетания — их понесёте в тренинг.
+              </li>
+            </ol>
+            <h3>Проверьте готовность</h3>
+            <div class="checks">
+              <label
+                ><input type="checkbox" />Прочитал вслух двадцать слов и назвал
+                правило для каждого.</label
+              >
+              <label
+                ><input type="checkbox" />Объяснил пять правил чтения своими
+                словами.</label
+              >
+              <label
+                ><input type="checkbox" />Различаю ei и ie, eu и äu, z и s, v и
+                w на примерах.</label
+              >
+              <label
+                ><input type="checkbox" />Выбираю приветствие и прощание по
+                ситуации и не путаю du и Sie.</label
+              >
+              <label
+                ><input type="checkbox" />Сказал три фразы о себе с глаголом на
+                втором месте.</label
+              >
+              <label
+                ><input type="checkbox" />Записал, что пока не получается — это
+                тема тренинга.</label
+              >
+            </div>
+            <details>
+              <summary>Заполнить и скачать карточку</summary>
+              <label for="draft" class="small"
+                >Данные остаются только в открытой вкладке и не сохраняются
+                автоматически. Скачайте карточку перед выходом.</label
+              >
+              <textarea id="draft" spellcheck="true">
+# Карточка чтения · Урок 1.1
+
+## Двадцать слов вслух
+Слово / перевод / подсказка произношения / правило
+1. neun — девять — нойн — eu = ой
+2. sieben — семь — зибен — ie = долгое и; s перед гласной = з
+3. Schule — школа — шуле — sch = ш
+4. sprechen — говорить — шпрехен — st/sp в начале = шт/шп
+5. Buch — книга — бух — ch после u = х
+6. ich — я — ихь (мягкий) — ch после i = мягкий хь
+7. Zeit — время — цайт — z = ц; ei = ай
+8. Vater — отец — фата — v = ф; -er в конце = а
+9. Häuser — дома — хойзер — äu = ой
+10. Uhr — час, часы — ур — немая h удлиняет
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+
+## Пять правил своими словами
+1.
+2.
+3.
+4.
+5.
+
+## Приветствия и прощания
+Приветствие (du):
+Приветствие (Sie):
+Приветствие вечером:
+Прощание (du):
+Прощание (Sie):
+Прощание, если увидимся завтра:
+
+## Три фразы о себе
+Ich heiße …
+Ich bin …
+Ich komme aus …
+
+## Что вызвало затруднение
+Звуки:
+Сочетания букв:
+Что тренировать в первую очередь:
+</textarea
+              >
+              <div class="actions">
+                <button type="button" class="btn primary" id="download">
+                  Скачать карточку .md ↓
+                </button>
+                <button type="button" class="btn" id="downloadBrief">
+                  Скачать бриф для тренинга .md ↓
+                </button>
+              </div>
+            </details>
+            <details>
+              <summary>Как проходит тренинг по этому уроку</summary>
+              <p class="small">
+                Тренинг идёт в отдельном чате, не на этой странице. Скачайте
+                бриф и вставьте его первым сообщением сессии. Порядок: чтение
+                вслух двадцати слов с разбором звуков, мини-диктант из шести
+                слов на ei, ie, eu, sch, ch, затем диалог приветствия и прощания
+                в трёх ситуациях — коридор, телефон, уход домой. В конце сессии
+                тренер выдаёт журнал ошибок и три строки возврата для следующего
+                урока.
+              </p>
+            </details>
+            <details>
+              <summary>Самостоятельное усложнение · не обязательно</summary>
+              <p>
+                Найдите в словаре пять слов с сочетанием ch и определите,
+                твёрдый там звук или мягкий, по предшествующей гласной. Затем
+                найдите три слова с ß и три с ss и объясните выбор написания
+                через долготу гласной.
+              </p>
+            </details>
+          </section>
+
+          <section class="materials" id="materials">
+            <span class="eyebrow">Без лишнего чтения</span>
+            <h2>Полезные материалы</h2>
+            <a
+              class="resource"
+              href="https://learngerman.dw.com/en/beginners/s-62078399"
+              target="_blank"
+              rel="noopener"
+              ><strong>Deutsche Welle · уровни A1–A2 ↗</strong
+              ><span
+                >Бесплатные курсы с аудио и видео: здесь слушать живое
+                произношение букв и слов.</span
+              ></a
+            >
+            <a
+              class="resource"
+              href="https://learngerman.dw.com/en/nicos-weg/c-36519789"
+              target="_blank"
+              rel="noopener"
+              ><strong>Nicos Weg · A1 ↗</strong
+              ><span
+                >Видеокурс с самого начала. Первые серии — приветствие, имя,
+                профессия: ровно темы урока.</span
+              ></a
+            >
+            <a
+              class="resource"
+              href="https://www.vhs-lernportal.de/"
+              target="_blank"
+              rel="noopener"
+              ><strong>vhs-Lernportal ↗</strong
+              ><span
+                >Бесплатный курс A1 с интерактивными упражнениями и поддержкой
+                тьюторов.</span
+              ></a
+            >
+            <a
+              class="resource"
+              href="https://www.goethe.de/de/spr/ueb.html"
+              target="_blank"
+              rel="noopener"
+              ><strong
+                >Goethe-Institut · бесплатно практиковать немецкий ↗</strong
+              ><span
+                >Упражнения и приложения от A1 до C2, в том числе для
+                произношения.</span
+              ></a
+            >
+            <a
+              class="resource"
+              href="https://www.youtube.com/results?search_query=deutsche+Aussprache+Alphabet+f%C3%BCr+Anf%C3%A4nger"
+              target="_blank"
+              rel="noopener"
+              ><strong>Видео по произношению и алфавиту ↗</strong
+              ><span
+                >Поиск по теме на YouTube: выберите ролик, где показывают
+                положение губ для ö и ü.</span
+              ></a
+            >
+            <a
+              class="resource"
+              href="https://www.easygerman.org/"
+              target="_blank"
+              rel="noopener"
+              ><strong>Easy German ↗</strong
+              ><span
+                >Уличные интервью с двойными субтитрами. Слушать живую речь
+                полезно уже с первого урока.</span
+              ></a
+            >
+            <details>
+              <summary>Происхождение и границы материала</summary>
+              <p class="small">
+                Правила чтения и примеры подобраны для этого курса под уровень
+                A1; русские подсказки произношения — учебное приближение, а не
+                транскрипция. Диалог и скрипты озвучки написаны для урока;
+                аудиофайлы готовятся отдельно и кладутся в папку
+                <code>deutsch/audio/</code> под именами из урока. Ситуации с
+                Антоном, Frau Weber и Herr Brandt — учебный кейс курса.
+              </p>
+            </details>
+          </section>
+        </article>
+
+        <section class="next">
+          <span class="eyebrow">Что переносим в урок 1.2</span>
+          <h2 style="margin-top: 14px">
+            Не заученные слова, а работающее правило
+          </h2>
+          <p>
+            Карточку чтения, список затруднений и три фразы о себе. Дальше —
+            представление целиком: имя, страна, профессия, встречные вопросы и
+            выбор между du и Sie в разговоре с командой.
+          </p>
+          <div class="actions">
+            <button type="button" class="btn" disabled>
+              Урок 1.2 · Кто вы: представление и вежливая дистанция → файл
+              готовится
+            </button>
+            <a class="btn" href="../index.html">К карте курса</a>
+          </div>
+        </section>
+
+        <footer class="foot">
+          BatorskyLab · Изучаем немецкий язык: с нуля до C1 / Урок 1.1 ·
+          Прогресс и черновик автоматически не сохраняются.
+        </footer>
+      </div>
+    </main>
+
+    <script>
+      const $ = (s) => document.querySelector(s);
+
+      /* ---------- меню ---------- */
+      const menu = $("#menu");
+      menu.addEventListener("click", () => {
+        const open = $("#sidebar").classList.toggle("open");
+        menu.setAttribute("aria-expanded", String(open));
+        if (open) $("#sidebar").scrollIntoView({ block: "start" });
+      });
+
+      /* ---------- алфавит ---------- */
+      const LETTERS = [
+        [
+          "A a",
+          "а",
+          "der Abend — вечер",
+          "Читается как русское «а»: долгое или короткое.",
+        ],
+        [
+          "B b",
+          "бэ",
+          "das Büro — бюро",
+          "Как «б»; в конце слова оглушается до «п».",
+        ],
+        [
+          "C c",
+          "цэ",
+          "das Café — кафе",
+          "В заимствованиях: перед a, o, u — «к», перед e, i — «ц».",
+        ],
+        [
+          "D d",
+          "дэ",
+          "danke — спасибо",
+          "Как «д»; в конце слова оглушается до «т».",
+        ],
+        [
+          "E e",
+          "э",
+          "essen — есть, кушать",
+          "Долгое «э» или короткое открытое «э».",
+        ],
+        ["F f", "эф", "die Firma — фирма", "Как «ф»."],
+        [
+          "G g",
+          "гэ",
+          "gut — хорошо",
+          "Как «г»; в окончании -ig звучит как мягкий «хь»: richtig.",
+        ],
+        [
+          "H h",
+          "ха",
+          "hallo — привет",
+          "В начале слова — легкий выдох; после гласной не читается и удлиняет её.",
+        ],
+        ["I i", "и", "ich — я", "Долгое «и» или короткое «и»."],
+        ["J j", "йот", "ja — да", "Как «й»."],
+        ["K k", "ка", "der Kaffee — кофе", "Как «к»."],
+        ["L l", "эль", "links — налево", "Мягче русского «л»."],
+        ["M m", "эм", "der Morgen — утро", "Как «м»."],
+        ["N n", "эн", "nein — нет", "Как «н»; перед k даёт «нк»: danke."],
+        [
+          "O o",
+          "о",
+          "das Obst — фрукты",
+          "Долгое «о» или короткое открытое «о».",
+        ],
+        ["P p", "пэ", "der Plan — план", "Как «п»."],
+        [
+          "Q q",
+          "ку",
+          "die Quelle — источник",
+          "Всегда в паре qu, читается «кв».",
+        ],
+        [
+          "R r",
+          "эр",
+          "rechts — направо",
+          "Гортанное «р»; в конце слова звучит почти как «а».",
+        ],
+        [
+          "S s",
+          "эс",
+          "die Sonne — солнце",
+          "Перед гласной — «з», в сочетании ss — «с».",
+        ],
+        [
+          "T t",
+          "тэ",
+          "der Tag — день",
+          "Как «т»; в окончании -tion читается «ц»: Information.",
+        ],
+        ["U u", "у", "die Uhr — час, часы", "Как «у»: долгое или короткое."],
+        [
+          "V v",
+          "фау",
+          "vier — четыре",
+          "Обычно «ф»; в заимствованиях «в»: Vase, Villa.",
+        ],
+        ["W w", "вэ", "wir — мы", "Как русское «в»."],
+        ["X x", "икс", "das Taxi — такси", "Читается «кс»."],
+        [
+          "Y y",
+          "юпсилон",
+          "das System — система",
+          "В немецких словах чаще как «ю», в заимствованиях по-разному.",
+        ],
+        ["Z z", "цэт", "die Zeit — время", "Всегда «ц», никогда «з»."],
+        [
+          "Ä ä",
+          "э, умлаут",
+          "spät — поздно",
+          "Долгое открытое «э». В словаре считается вариантом a.",
+        ],
+        [
+          "Ö ö",
+          "ё, умлаут",
+          "schön — красиво",
+          "Губы округлены, язык как при «э». Точного русского соответствия нет.",
+        ],
+        [
+          "Ü ü",
+          "ю, умлаут",
+          "über — над, о",
+          "Губы округлены, язык как при «и». Точного русского соответствия нет.",
+        ],
+        [
+          "ß",
+          "эсцет",
+          "die Straße — улица",
+          "Всегда «с»; пишется после долгой гласной или дифтонга.",
+        ],
+      ];
+      const alpha = $("#alpha"),
+        alphaDetail = $("#alphaDetail");
+      LETTERS.forEach((L, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = L[0];
+        if (i >= 26) b.className = "uml";
+        b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", () => {
+          [...alpha.children].forEach((x) =>
+            x.setAttribute("aria-pressed", String(x === b)),
+          );
+          alphaDetail.innerHTML =
+            '<span class="letter">' +
+            L[0] +
+            "</span>" +
+            "<p><strong>Название:</strong> " +
+            L[1] +
+            "</p>" +
+            '<p><strong>Пример:</strong> <span class="de">' +
+            L[2] +
+            "</span></p>" +
+            "<p>" +
+            L[3] +
+            "</p>";
+        });
+        alpha.appendChild(b);
+      });
+      alpha.children[0].click();
+
+      /* ---------- правила чтения ---------- */
+      const RULES = [
+        {
+          t: "ei и ie",
+          h: "ei читается «ай», ie — долгое «и»",
+          w: [
+            ["mein", "майн — мой"],
+            ["zwei", "цвай — два"],
+            ["wie", "ви — как"],
+            ["sieben", "зибен — семь"],
+          ],
+          n: "Подсказка: смотрите на вторую букву сочетания. Если это i — звук «ай», если e — долгое «и».",
+        },
+        {
+          t: "eu и äu",
+          h: "Оба сочетания читаются «ой»",
+          w: [
+            ["heute", "хойте — сегодня"],
+            ["neun", "нойн — девять"],
+            ["Häuser", "хойзер — дома"],
+            ["Leute", "лойте — люди"],
+          ],
+          n: "Äu — это умлаут от au, поэтому звучит так же, как eu.",
+        },
+        {
+          t: "sch",
+          h: "sch всегда читается «ш»",
+          w: [
+            ["Schule", "шуле — школа"],
+            ["schnell", "шнель — быстро"],
+            ["Tisch", "тиш — стол"],
+            ["Schlüssel", "шлюсель — ключ"],
+          ],
+          n: "Три буквы дают один звук. В конце слова тоже: Tisch.",
+        },
+        {
+          t: "sp и st",
+          h: "В начале слова или корня — «шп» и «шт»",
+          w: [
+            ["sprechen", "шпрехен — говорить"],
+            ["Stadt", "штат — город"],
+            ["spät", "шпэт — поздно"],
+            ["verstehen", "ферштейен — понимать"],
+          ],
+          n: "В середине слова, где st не начинает корень, привычного «ш» нет: Fenster — «фенстер».",
+        },
+        {
+          t: "ch после a, o, u, au",
+          h: "Твёрдый «х», как в «ухо»",
+          w: [
+            ["Buch", "бух — книга"],
+            ["acht", "ахт — восемь"],
+            ["noch", "нох — ещё"],
+            ["auch", "аух — тоже"],
+          ],
+          n: "Язык оттянут назад, звук получается твёрдым и глубоким.",
+        },
+        {
+          t: "ch после e, i, ä, ö, ü",
+          h: "Мягкий «хь», как в «хитрый»",
+          w: [
+            ["ich", "ихь — я"],
+            ["nicht", "нихьт — не"],
+            ["Milch", "мильхь — молоко"],
+            ["München", "мюнхьен — Мюнхен"],
+          ],
+          n: "То же после l, n, r и в начале слова. Это не «ш» и не «к»: ich не «иш» и не «ик».",
+        },
+        {
+          t: "z",
+          h: "Буква z всегда читается «ц»",
+          w: [
+            ["Zeit", "цайт — время"],
+            ["zwei", "цвай — два"],
+            ["Zimmer", "цимер — комната"],
+            ["Zahl", "цаль — число"],
+          ],
+          n: "Звук «з» в немецком даёт буква s перед гласной, а не z.",
+        },
+        {
+          t: "v и w",
+          h: "v обычно «ф», w — «в»",
+          w: [
+            ["vier", "фир — четыре"],
+            ["Vater", "фата — отец"],
+            ["wir", "вир — мы"],
+            ["wo", "во — где"],
+          ],
+          n: "В заимствованиях v может читаться «в»: Vase, Villa, Virus. Такие слова запоминаем отдельно.",
+        },
+        {
+          t: "s, ss, ß",
+          h: "s перед гласной — «з»; ss и ß — «с»",
+          w: [
+            ["Sonne", "зонне — солнце"],
+            ["lesen", "лезен — читать"],
+            ["Wasser", "васер — вода"],
+            ["Straße", "штрасе — улица"],
+          ],
+          n: "После короткой гласной пишется ss: Wasser, muss. После долгой гласной или дифтонга — ß: Straße, groß.",
+        },
+        {
+          t: "немая h и двойные гласные",
+          h: "h после гласной не читается и удлиняет её",
+          w: [
+            ["Uhr", "ур — часы"],
+            ["sehr", "зер — очень"],
+            ["Bahn", "бан — железная дорога"],
+            ["Boot", "бот — лодка"],
+          ],
+          n: "Двойная гласная тоже означает долготу: See, Beet, Boot. Удвоенная согласная — краткость: Bett, offen.",
+        },
+        {
+          t: "умлауты ä, ö, ü",
+          h: "Умлаут меняет звук, а не только написание",
+          w: [
+            ["spät", "шпэт — поздно"],
+            ["schön", "шён — красиво"],
+            ["über", "юбер — над, о"],
+            ["fünf", "фюнф — пять"],
+          ],
+          n: "Для ö скажите «э» с округлёнными губами, для ü — «и» с округлёнными губами. schon — «уже», schön — «красиво».",
+        },
+        {
+          t: "безударные окончания",
+          h: "-er в конце звучит почти как «а», -en редуцируется",
+          w: [
+            ["Vater", "фата — отец"],
+            ["Lehrer", "лера — учитель"],
+            ["aber", "аба — но"],
+            ["kommen", "комен — приходить"],
+          ],
+          n: "Не пытайтесь выговорить в окончании полноценные «ер» и «ен»: немецкий их ослабляет.",
+        },
+      ];
+      const ruleTabs = $("#ruleTabs"),
+        ruleView = $("#ruleView");
+      RULES.forEach((r, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = i + 1 + " · " + r.t;
+        b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", () => {
+          [...ruleTabs.children].forEach((x) =>
+            x.setAttribute("aria-pressed", String(x === b)),
+          );
+          ruleView.innerHTML =
+            "<h3>" +
+            r.h +
+            "</h3>" +
+            '<div class="words">' +
+            r.w
+              .map(
+                (w) =>
+                  '<div class="word"><b>' +
+                  w[0] +
+                  "</b><span>" +
+                  w[1] +
+                  "</span></div>",
+              )
+              .join("") +
+            "</div>" +
+            '<p class="note">' +
+            r.n +
+            "</p>";
+        });
+        ruleTabs.appendChild(b);
+      });
+      ruleTabs.children[0].click();
+
+      /* ---------- тренажёры ---------- */
+      function makeTrainer(rootId, title, items) {
+        const root = document.getElementById(rootId);
+        let idx = 0,
+          score = 0,
+          answered = false;
+        function head() {
+          return (
+            '<div class="trainer-head"><span>' +
+            title +
+            "</span>" +
+            '<span class="bar"><i style="width:' +
+            (idx / items.length) * 100 +
+            '%"></i></span>' +
+            "<span>Задание " +
+            Math.min(idx + 1, items.length) +
+            " из " +
+            items.length +
+            " · верно " +
+            score +
+            "</span></div>"
+          );
+        }
+        function render() {
+          answered = false;
+          const it = items[idx];
+          root.innerHTML =
+            head() +
+            '<p class="task">' +
+            it.q +
+            "</p>" +
+            '<div class="opts" id="' +
+            rootId +
+            '-opts"></div>' +
+            '<div id="' +
+            rootId +
+            '-fb"></div>' +
+            '<div class="actions" style="margin-top:16px"><button type="button" class="btn primary" id="' +
+            rootId +
+            '-next" disabled>Дальше →</button></div>';
+          const opts = document.getElementById(rootId + "-opts");
+          it.o.forEach((text, k) => {
+            const b = document.createElement("button");
+            b.type = "button";
+            b.className = "opt";
+            b.innerHTML =
+              '<span class="k">' + (k + 1) + "</span><span>" + text + "</span>";
+            b.addEventListener("click", () => answer(k));
+            opts.appendChild(b);
+          });
+          document
+            .getElementById(rootId + "-next")
+            .addEventListener("click", () => {
+              if (idx < items.length - 1) {
+                idx++;
+                render();
+              } else finish();
+            });
+        }
+        function answer(k) {
+          if (answered) return;
+          answered = true;
+          const it = items[idx],
+            ok = k === it.a;
+          if (ok) score++;
+          const opts = document.getElementById(rootId + "-opts");
+          [...opts.children].forEach((b, j) => {
+            b.disabled = true;
+            if (j === it.a) b.classList.add("right");
+            else if (j === k) b.classList.add("wrong");
+          });
+          document.getElementById(rootId + "-fb").innerHTML =
+            '<p class="fb' +
+            (ok ? "" : " bad") +
+            '"><strong>' +
+            (ok ? "Верно. " : "Не совсем. ") +
+            "</strong>" +
+            it.e +
+            "</p>";
+          const nx = document.getElementById(rootId + "-next");
+          nx.disabled = false;
+          nx.textContent =
+            idx < items.length - 1 ? "Дальше →" : "Показать результат";
+          nx.focus();
+          root.querySelector(".trainer-head span:last-child").textContent =
+            "Задание " +
+            (idx + 1) +
+            " из " +
+            items.length +
+            " · верно " +
+            score;
+        }
+        function finish() {
+          const pct = Math.round((score / items.length) * 100);
+          root.innerHTML =
+            '<div class="trainer-head"><span>' +
+            title +
+            '</span><span class="bar"><i style="width:100%"></i></span><span>Итог</span></div>' +
+            '<p class="fb' +
+            (pct >= 80 ? "" : " bad") +
+            '"><strong>' +
+            score +
+            " из " +
+            items.length +
+            " (" +
+            pct +
+            "%)</strong><br>" +
+            (pct >= 80
+              ? "Правила работают. Переходите к практике и соберите карточку чтения."
+              : "Вернитесь к разделу с правилами и пройдите тренажёр ещё раз: важно применять правило, а не угадывать.") +
+            "</p>" +
+            '<div class="actions" style="margin-top:16px"><button type="button" class="btn primary" id="' +
+            rootId +
+            '-again">Пройти заново</button></div>';
+          document
+            .getElementById(rootId + "-again")
+            .addEventListener("click", () => {
+              idx = 0;
+              score = 0;
+              render();
+            });
+        }
+        render();
+      }
+
+      makeTrainer("trainerLesen", "Как звучит слово", [
+        {
+          q: 'Прочитайте слово <span class="de big-de">neun</span> — «девять».',
+          o: ["нейн", "нойн", "неун"],
+          a: 1,
+          e: "Сочетание eu читается «ой»: neun — «нойн».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">sieben</span> — «семь».',
+          o: ["сайбен", "сибен", "зибен"],
+          a: 2,
+          e: "ie — долгое «и», а s перед гласной даёт «з»: sieben — «зибен».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">Schule</span> — «школа».',
+          o: ["шуле", "схуле", "шулле"],
+          a: 0,
+          e: "sch — один звук «ш». Первая гласная долгая, поэтому «шуле».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">sprechen</span> — «говорить».',
+          o: ["спрехен", "шпрехен", "шпречен"],
+          a: 1,
+          e: "sp в начале слова читается «шп», ch после e — мягкий «хь»: «шпрехен».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">Buch</span> — «книга».',
+          o: ["бук", "бюхь", "бух"],
+          a: 2,
+          e: "После u звук ch твёрдый, как в «ухо»: Buch — «бух».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">ich</span> — «я».',
+          o: ["ик", "ихь, мягкий", "иш"],
+          a: 1,
+          e: "После i звук ch мягкий, как в «хитрый». Не «ик» и не «иш».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">Zeit</span> — «время».',
+          o: ["зайт", "цейт", "цайт"],
+          a: 2,
+          e: "z всегда «ц», ei — «ай»: Zeit — «цайт».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">Vater</span> — «отец».',
+          o: ["фата", "вата", "фатер"],
+          a: 0,
+          e: "v читается «ф», а безударное -er в конце звучит почти как «а»: «фата».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">Häuser</span> — «дома».',
+          o: ["хаузер", "хойзер", "хойсер"],
+          a: 1,
+          e: "äu читается «ой», s перед гласной даёт «з»: «хойзер».",
+        },
+        {
+          q: 'Прочитайте слово <span class="de big-de">Uhr</span> — «час, часы».',
+          o: ["ухр", "уэр", "ур"],
+          a: 2,
+          e: "h после гласной не читается, она только удлиняет звук: Uhr — «ур».",
+        },
+      ]);
+
+      makeTrainer("trainerGruss", "Что уместно в ситуации", [
+        {
+          q: "Девять утра, коридор бюро. Вы встречаете Frau Weber, руководителя проекта, обращение на Sie.",
+          o: ["Tschüss, Weber!", "Guten Morgen, Frau Weber.", "Gute Nacht!"],
+          a: 1,
+          e: "Утром здороваются Guten Morgen, к фамилии добавляют Frau или Herr. Tschüss — прощание, Gute Nacht — перед сном.",
+        },
+        {
+          q: "Вы впервые звоните в фирму, собеседник вам незнаком.",
+          o: ["Guten Tag, hier ist Anton.", "Hallo, du!", "Bis später!"],
+          a: 0,
+          e: "Нейтрально-вежливое Guten Tag и представление по телефону: hier ist Anton. Bis später — прощание.",
+        },
+        {
+          q: "Herr Brandt предложил перейти на du и говорит вам: Hallo!",
+          o: ["Auf Wiedersehen!", "Guten Tag, Herr Brandt.", "Hallo, Jonas!"],
+          a: 2,
+          e: "После перехода на du уместно Hallo и имя. Возврат к Herr Brandt звучит как отказ от предложенного du.",
+        },
+        {
+          q: "Конец рабочего дня, вы уходите. Frau Weber, обращение на Sie.",
+          o: ["Auf Wiedersehen, Frau Weber.", "Guten Morgen!", "Hallo!"],
+          a: 0,
+          e: "Вежливое прощание — Auf Wiedersehen. Guten Morgen и Hallo используются при встрече.",
+        },
+        {
+          q: "Вы уходите от коллеги, с которым на du, и увидитесь завтра.",
+          o: ["Mit freundlichen Grüßen", "Bis morgen, Jonas!", "Guten Tag!"],
+          a: 1,
+          e: "Bis morgen — «до завтра». Mit freundlichen Grüßen — подпись в письме, а не устная фраза.",
+        },
+        {
+          q: "Домашняя ситуация: близкий человек идёт спать.",
+          o: ["Guten Abend!", "Guten Tag!", "Gute Nacht!"],
+          a: 2,
+          e: "Gute Nacht — пожелание перед сном. Guten Abend говорят при встрече вечером.",
+        },
+      ]);
+
+      /* ---------- позиции глагола ---------- */
+      const SATZ = [
+        {
+          t: "Повествование",
+          w: ["Ich", "heiße", "Anton."],
+          v: 1,
+          n: "Подлежащее на первом месте, спрягаемый глагол heiße — на втором. Это базовый порядок немецкого предложения.",
+        },
+        {
+          t: "Вопрос с вопросительным словом",
+          w: ["Wie", "heißen", "Sie?"],
+          v: 1,
+          n: "Вопросительное слово занимает первое место, глагол всё равно остаётся на втором: Wie heißen Sie?",
+        },
+        {
+          t: "Вопрос без вопросительного слова",
+          w: ["Kommen", "Sie", "aus", "Russland?"],
+          v: 0,
+          n: "Если вопросительного слова нет, глагол выходит на первое место: Kommen Sie aus Russland?",
+        },
+        {
+          t: "Обстоятельство в начале",
+          w: ["Heute", "beginnt", "die", "Arbeit."],
+          v: 1,
+          n: "Первое место занял не подлежащее, а обстоятельство heute. Глагол beginnt всё равно второй, подлежащее уходит за него.",
+        },
+      ];
+      const satzTabs = $("#satzTabs"),
+        satzView = $("#satzView"),
+        satzNote = $("#satzNote");
+      SATZ.forEach((s, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = s.t;
+        b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", () => {
+          [...satzTabs.children].forEach((x) =>
+            x.setAttribute("aria-pressed", String(x === b)),
+          );
+          satzView.innerHTML = s.w
+            .map(
+              (w, k) =>
+                '<span class="tok' +
+                (k === s.v ? " verb" : "") +
+                '"><b>' +
+                (k + 1) +
+                "</b>" +
+                w +
+                "</span>",
+            )
+            .join("");
+          satzNote.textContent = s.n;
+        });
+        satzTabs.appendChild(b);
+      });
+      satzTabs.children[0].click();
+
+      /* ---------- аудио: аккуратный откат ---------- */
+      document.querySelectorAll("[data-audio]").forEach((box) => {
+        const player = box.querySelector("audio");
+        const note = box.querySelector(".audio-note");
+        const dl = box.querySelector("[data-dl]");
+        const fail = () => {
+          player.hidden = true;
+          if (dl) dl.hidden = true;
+          note.hidden = false;
+        };
+        player.addEventListener("error", fail);
+        player.addEventListener("loadedmetadata", () => {
+          note.hidden = true;
+          if (dl) dl.hidden = false;
+        });
+        if (player.error) fail();
+      });
+
+      /* ---------- квиз ---------- */
+      const form = $("#quizForm"),
+        result = $("#result");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        let count = 0,
+          missing = 0;
+        const qs = [...form.querySelectorAll(".question")];
+        qs.forEach((q) => {
+          const sel = q.querySelector("input:checked"),
+            fb = q.querySelector(".feedback");
+          q.classList.remove("right", "wrong");
+          if (!sel) {
+            missing++;
+            q.classList.add("wrong");
+            fb.textContent = "Выберите вариант ответа.";
+            return;
+          }
+          const ok = sel.value === q.dataset.answer;
+          count += Number(ok);
+          q.classList.add(ok ? "right" : "wrong");
+          fb.textContent =
+            (ok ? "Верно. " : "Не совсем. ") + q.dataset.explanation;
+        });
+        result.textContent =
+          "Правильных ответов: " +
+          count +
+          " из " +
+          qs.length +
+          ". " +
+          (missing
+            ? "Не отвечено: " + missing + "."
+            : count >= 5
+              ? "Порог пройден — переходите к практике и тренингу."
+              : "Вернитесь к правилам чтения и проверьте ответы ещё раз.");
+        if (missing)
+          qs.find((q) => !q.querySelector("input:checked"))
+            .querySelector("input")
+            .focus();
+      });
+      form.addEventListener("change", (e) => {
+        const q = e.target.closest(".question");
+        if (q) {
+          q.classList.remove("right", "wrong");
+          q.querySelector(".feedback").textContent = "";
+          result.textContent = "Ответ изменён — проверьте результат ещё раз.";
+        }
+      });
+      form.addEventListener("reset", () => {
+        setTimeout(() => {
+          form.querySelectorAll(".question").forEach((q) => {
+            q.classList.remove("right", "wrong");
+            q.querySelector(".feedback").textContent = "";
+          });
+          result.textContent = "";
+        }, 0);
+      });
+
+      /* ---------- скачивание ---------- */
+      function download(name, text) {
+        const u = URL.createObjectURL(
+          new Blob([text], { type: "text/markdown;charset=utf-8" }),
+        );
+        const a = document.createElement("a");
+        a.href = u;
+        a.download = name;
+        document.body.append(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(u), 1000);
+      }
+      $("#download").addEventListener("click", () =>
+        download("1.1-lese-karte.md", $("#draft").value),
+      );
+      $("#downloadBrief").addEventListener("click", () => {
+        download(
+          "brief-01-01.md",
+          `# Бриф тренинга · Урок 1.1
+
+Курс: Изучаем немецкий язык: с нуля до C1 (BatorskyLab)
+Часть 1 · с нуля до A1 · раздел 1 «Первый контакт»
+Тема: буквы, звуки и первое Hallo
+
+## Цель
+Читать вслух незнакомое слово по правилам и здороваться, не угадывая произношение.
+
+## Ситуация героя
+Первый день Антона в бюро. Frau Weber встречает его в коридоре и представляется.
+
+## Лексика (только эта)
+Алфавит; ä, ö, ü, ß; сочетания ei и ie, eu и äu, sch, sp и st, ch, z, v и w.
+Приветствия и прощания: Hallo, Guten Morgen, Guten Tag, Guten Abend, Gute Nacht,
+Auf Wiedersehen, Tschüss, Bis morgen, Bis später, Danke schön, Willkommen.
+Фразы: Ich heiße …, Ich bin Architekt, Ich komme aus Russland, Wie heißen Sie?
+
+## Грамматика (только эта)
+Местоимения ich, du, Sie. Спряжение sein, heißen, kommen в этих формах.
+Спрягаемый глагол на втором месте; в вопросе без вопросительного слова — на первом.
+Существительные с заглавной буквы и с артиклем der, die, das. Профессия без артикля.
+
+## Тренировать
+1. Чтение вслух: двадцать слов, для каждого назвать правило; разбор ошибок в звуках.
+2. Мини-диктант: шесть слов на ei, ie, eu, sch, ch — записать и сверить.
+3. Диалог: приветствие и прощание в трёх ситуациях — коридор бюро, телефонный звонок, уход домой.
+
+## Критерий «сдано»
+Читает двадцать незнакомых слов вслух и объясняет пять правил чтения;
+здоровается и прощается уместно, не путает du и Sie; говорит три фразы о себе.
+
+## Артефакт урока
+Карточка чтения → файл 1.1-lese-karte.md
+
+## Что вернуть в чат-мастерскую (три строки)
+Освоено:
+Провалено (коды ошибок):
+Что заложить в следующий урок:
+`,
+        );
+      });
+
+      /* ---------- подсветка оглавления ---------- */
+      if ("IntersectionObserver" in window) {
+        const links = [...document.querySelectorAll(".sidenav a")];
+        const io = new IntersectionObserver(
+          (es) => {
+            const v = es
+              .filter((e) => e.isIntersecting)
+              .sort(
+                (a, b) => a.boundingClientRect.top - b.boundingClientRect.top,
+              );
+            if (v.length)
+              links.forEach((a) => {
+                if (a.hash === "#" + v[0].target.id)
+                  a.setAttribute("aria-current", "location");
+                else a.removeAttribute("aria-current");
+              });
+          },
+          { rootMargin: "-5% 0px -65% 0px" },
+        );
+        links.forEach((a) => {
+          const el = document.querySelector(a.hash);
+          if (el) io.observe(el);
+        });
+      }
+    </script>
+  </body>
+</html>
